@@ -1,0 +1,260 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src file: data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<link rel="icon" href="data:,">
+<title>Arrakis • Checkpoint review</title>
+<style>
+:root {color-scheme:dark;--bg:#111313;--surface:#1a1d1d;--line:#353939;--sand:#f2c48c;--muted:#abb1b0;--paper:#f5f2ec}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--paper);font:15px/1.4 "Segoe UI",Arial,sans-serif}
+button{font:inherit;color:inherit;cursor:pointer;background:transparent;border:1px solid var(--line);border-radius:9px;display:inline-flex;align-items:center;justify-content:center;gap:9px;padding:10px 15px;font-weight:550;transition:background .13s,border-color .13s}
+button:disabled{opacity:.38;cursor:default}
+button:enabled:hover{background:#2b2e2d;border-color:#797d7a}
+button:focus-visible{outline:3px solid #ffda9f;outline-offset:3px}
+svg{width:19px;height:19px;flex:none;stroke:currentColor;fill:none;stroke-width:1.65;stroke-linecap:round;stroke-linejoin:round}
+header,.brand,.actions,.between,.status,.row,.nav,.name{display:flex;align-items:center;gap:12px}
+header,.between{justify-content:space-between}
+header{border-bottom:1px solid var(--line);min-height:73px}
+header>div,main{width:min(95%,1660px);margin:auto}
+.brand{letter-spacing:.28em;font-size:18px;font-weight:600}
+.brand svg{width:43px;height:43px;color:var(--sand)}
+.tag{margin-left:6px;border-left:1px solid #474b49;padding-left:22px;color:#c3c7c5;letter-spacing:0;font-weight:400;font-size:14px}
+.status{font-size:13px;color:var(--muted);gap:6px}
+.status svg{width:16px;height:16px}
+main{display:grid;grid-template-columns:minmax(0,1fr) clamp(300px,24vw,370px);gap:clamp(20px,2.3vw,44px);padding:clamp(17px,3vh,36px) 0}
+section{min-width:0}
+.eyebrow,.number{font:600 12px/1.4 Consolas,monospace;letter-spacing:.12em;color:var(--sand);text-transform:uppercase}
+h1,h2,p{margin:0}
+h1{font-size:clamp(24px,2.3vw,36px);font-weight:500;line-height:1.22;margin-top:4px;letter-spacing:-.027em}
+h2{font-size:19px;font-weight:600;letter-spacing:-.02em}
+.nav{gap:8px}
+.nav button{font-size:14px}
+#next{background:var(--sand);color:#241c12;border-color:var(--sand)}
+#next:enabled:hover{background:#ffdaab}
+#position{font-variant-numeric:tabular-nums;color:#ddd9d2;font-size:14px;margin-right:7px}
+.stage{position:relative;background:#080909;display:flex;align-items:center;justify-content:center;overflow:hidden;border-radius:12px;margin:16px 0 18px;aspect-ratio:16/9;max-height:max(300px,calc(100dvh - 350px));width:100%}
+.stage img,dialog img{width:100%;height:100%;object-fit:contain;display:block}
+#expand,#close{position:absolute;right:14px;top:14px;border:1px solid #ffffff40;background:#101213c9;padding:10px;color:white}
+#expand:hover,#close:hover{background:#191919}
+#missing{position:absolute;max-width:80%;text-align:center;color:#e7c1a2}
+#ratingTitle{font-size:16px;font-weight:600}
+#current{font-size:14px;font-weight:600;color:var(--muted)}
+#clear{border:0;padding:2px 6px;text-decoration:underline;color:var(--muted);font-size:13px}
+#choices{display:grid;grid-template-columns:repeat(5,1fr);gap:9px;margin-top:12px}
+.vote{position:relative;background:var(--surface);min-height:85px;padding:11px 4px;flex-direction:column;gap:6px;line-height:1.1;font-size:clamp(13px,1.04vw,16px)}
+.vote svg{height:30px;width:30px;color:var(--tone);stroke-width:1.6}
+.vote[aria-pressed=true],.vote[aria-pressed=true]:hover{background:color-mix(in srgb,var(--tone) 16%,var(--surface));border-color:var(--tone);box-shadow:inset 0 0 0 1px var(--tone)}
+.tick{position:absolute;right:9px;top:5px;color:var(--tone);display:none;font-size:17px}
+.vote[aria-pressed=true] .tick{display:block}
+aside{align-self:start;background:var(--surface);border:1px solid var(--line);border-radius:15px;overflow:hidden}
+.top{padding:20px 18px 14px}
+#count{font-size:13px;color:var(--sand);white-space:nowrap;font-variant-numeric:tabular-nums}
+progress{appearance:none;display:block;border:0;width:100%;height:5px;border-radius:4px;overflow:hidden;margin:14px 0 0;background:#3e4140}
+progress::-webkit-progress-bar{background:#3e4140}
+progress::-webkit-progress-value{background:var(--sand)}
+progress::-moz-progress-bar{background:var(--sand)}
+#list{padding:0 8px;display:grid;gap:3px}
+.entry{display:flex;justify-content:flex-start;gap:13px;width:100%;text-align:left;padding:9px;border-color:transparent;border-radius:9px;min-width:0}
+.entry img{width:clamp(66px,6.4vw,92px);aspect-ratio:16/9;object-fit:cover;border-radius:5px;flex:none}
+.entry[aria-current=true]{background:#332e27;border-color:#8d704e}
+.label{font-weight:600;font-size:14px;line-height:1.25}
+.answer{font-weight:400;display:block;color:var(--muted);font-size:13px;margin-top:4px}
+.entry .pointer{margin-left:auto;width:16px;color:var(--sand);opacity:0}
+.entry[aria-current=true] .pointer{opacity:1}
+.note{color:var(--muted);font-size:13px;margin:13px 17px 0;padding:15px 1px 18px;border-top:1px solid var(--line)}
+#export{font-size:14px;padding:9px 13px}
+dialog{background:#080909;position:fixed;inset:0;margin:auto;padding:0;width:98vw;height:96dvh;max-width:none;max-height:none;border:0;border-radius:8px}
+dialog::backdrop{background:#040505ef}
+[hidden]{display:none!important}
+@media(max-height:810px) and (min-width:901px){
+header{min-height:61px}main{padding:16px 0}.stage{margin:12px 0;max-height:max(275px,calc(100dvh - 300px))}.entry{padding:6px 9px}.entry img{width:72px}.top{padding-top:15px}.note{margin-top:9px;padding:12px 0}.vote{min-height:76px}.vote svg{width:26px;height:26px}}
+@media(max-width:1050px){.nav button{padding:9px}.tag{display:none}.entry{gap:9px}}
+@media(max-width:900px){
+main{grid-template-columns:1fr;width:94%;gap:22px}header>div{width:94%}.stage{max-height:none}#list{grid-template-columns:1fr 1fr}.entry img{width:72px}.brand{font-size:15px}header{min-height:60px}}
+@media(max-width:650px){
+header .between{flex-wrap:wrap;gap:6px;padding:10px 0}.brand svg{width:31px;height:31px}.brand{gap:7px}
+.status{font-size:12px}#saveText{max-width:130px}#export{padding:8px;font-size:13px}.actions{gap:6px}.nav span{display:none}.nav button{padding:10px}.nav{gap:5px}#position{white-space:nowrap;margin-right:1px;font-size:12px}.eyebrow{font-size:10px;letter-spacing:.08em}h1{font-size:22px}
+#choices{gap:4px}.vote{font-size:12px;padding:9px 2px;justify-content:flex-start;gap:7px}.vote svg{height:25px;width:25px}.tick{right:2px;top:1px;font-size:12px}#list{grid-template-columns:1fr}.stage{margin:13px 0}#ratingTitle{font-size:14px}#current{font-size:12px}.row{gap:4px}.entry img{width:82px}#expand{top:8px;right:8px;padding:7px}}
+@media(max-width:480px){header .status{display:none}.nav{flex-wrap:wrap;justify-content:flex-end;max-width:91px}#position{width:100%;text-align:center}#ratingTitle{max-width:44%}}
+</style>
+</head>
+<body>
+<header><div class="between">
+<div class="brand"><svg viewBox="0 0 44 44" aria-hidden="true"><circle cx="22" cy="22" r="20"/><circle cx="26" cy="14" r="5" fill="currentColor" stroke="none"/><path d="M3 26Q13 17 23 24T40 29M6 32Q17 23 27 30T36 35M12 38Q18 32 28 38"/></svg>ARRAKIS<span class="tag">Checkpoint review</span></div>
+<div class="actions"><span class="status"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="10" width="16" height="11" rx="3"/><path d="M7 10V7a5 5 0 0 1 10 0v3"/></svg><span id="saveText">Local review</span></span><button id="export"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12m-5-5 5 5 5-5M4 16v4h16v-4"/></svg>Save summary</button></div>
+</div></header>
+<main>
+<section aria-label="Slideshow">
+<div class="between">
+<div aria-live="polite"><div class="eyebrow" id="checkpoint"></div><h1 id="title"></h1></div>
+<div class="nav"><div id="position"></div>
+<button id="prev" aria-label="Previous slide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m14 6-6 6 6 6"/></svg><span>Previous</span></button>
+<button id="next" aria-label="Next slide"><span>Next</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m10 6 6 6-6 6"/></svg></button></div>
+</div>
+<div class="stage"><img id="photo" alt=""><p id="missing" hidden></p><button id="expand" aria-label="Enlarge preview" title="Enlarge preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6M9 21H3v-6"/></svg></button></div>
+<div class="between"><p id="ratingTitle">What do you think?</p><div class="row"><span id="current" aria-live="polite"></span><button id="clear" hidden>Clear rating</button></div></div>
+<div id="choices" role="group" aria-labelledby="ratingTitle"></div>
+</section>
+<aside aria-labelledby="summaryTitle">
+<div class="top"><div class="between"><h2 id="summaryTitle">Your ratings</h2><span id="count" aria-live="polite"></span></div><progress id="progress" value="0" aria-label="Slides rated"></progress></div>
+<div id="list"></div>
+<p class="note" id="note" aria-live="polite">Select any view to revisit it. Save summary downloads a text file to this device.</p>
+</aside>
+</main>
+<dialog id="zoom" aria-label="Enlarged preview"><img id="large" alt=""><button id="close" aria-label="Close enlarged preview"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m5 5 14 14M19 5 5 19"/></svg></button></dialog>
+<script>
+// For a new batch, copy this HTML file within this folder and update only this block.
+// Use a unique id for each checkpoint. Each filename is also its rating key.
+const batch = {
+ "id": "spice-gate-1-2-1-b1a7eef9",
+ "title": "Spice Gate 1.2.1",
+ "source": "Arrakis_1_2_1_Spice_Gate.blend",
+ "folder": "../FlightPreview/Mesas/Spice121/",
+ "slides": [
+  [
+   "North.png",
+   "North industrial district"
+  ],
+  [
+   "Gate.png",
+   "Collector at the gate"
+  ],
+  [
+   "Cannons.png",
+   "Shield Wall towers"
+  ],
+  [
+   "Shield.png",
+   "Shield generator"
+  ],
+  [
+   "Yard.png",
+   "Spice works"
+  ],
+  [
+   "Receiving.png",
+   "Arrival at the docks"
+  ],
+  [
+   "Water.png",
+   "Water treatment"
+  ],
+  [
+   "Institute.png",
+   "Research institutes"
+  ],
+  [
+   "Barracks.png",
+   "Northern barracks"
+  ],
+  [
+   "GuestRow.png",
+   "Three visitor hotels"
+  ],
+  [
+   "Keep.png",
+   "Paul’s enlarged keep"
+  ],
+  [
+   "Palace.png",
+   "Palace from above"
+  ],
+  [
+   "District.png",
+   "Industrial street plan"
+  ]
+ ]
+};
+// End of checkpoint configuration.
+const names=["Really don't like","Don't like","Neutral","Like","Really like"];
+const tones=["#f59887","#f4bb83","#c1c8cf","#91d5bf","#72df9f"];
+const $=id=>document.getElementById(id);
+const slides=batch.slides, key="arrakis.review.v1."+batch.id;
+let index=0, ratings={}, available=true, local=true;
+function useMemory(){
+ local=false; $("saveText").textContent="This tab only";
+ $("note").textContent="Browser storage is unavailable. Use Save summary before closing this tab.";
+}
+try{
+ const stored=JSON.parse(localStorage.getItem(key)||"{}");
+ for(const [file] of slides) if(stored && names.includes(stored[file]))ratings[file]=stored[file];
+}catch(e){useMemory()}
+document.title="Arrakis • "+batch.title+" review";
+$("checkpoint").textContent=batch.title+"  /  Review";
+$("progress").max=slides.length;
+function save(){
+ if(!local)return;
+ try{
+  localStorage.setItem(key,JSON.stringify(ratings));
+  $("saveText").textContent="Saved in this browser";
+ }catch(e){useMemory()}
+}
+const rows=slides.map(([file,name],i)=>{
+ const button=document.createElement("button");button.className="entry";
+ button.innerHTML='<img alt=""><span class="label"><span></span><span class="answer"></span></span><svg class="pointer" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>';
+ button.querySelector("img").src=batch.folder+file;
+ button.querySelector(".label span").textContent=name;
+ button.onclick=()=>show(i);
+ $("list").append(button);return button;
+});
+const mouths=["M6 17Q12 8 18 17","M7 16Q12 12 17 16","M7 15H17","M7 14Q12 19 17 14","M6 13Q12 22 18 13"];
+const buttons=names.map((name,i)=>{
+ const b=document.createElement("button");b.className="vote";b.style.setProperty("--tone",tones[i]);
+ b.innerHTML='<svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10.6"/><path d="M8 9v.6M16 9v.6" stroke-width="2.2"/><path d="'+mouths[i]+'"/></svg><span></span><span aria-hidden="true" class="tick">✓</span>';
+ b.querySelector("span").textContent=name;
+ b.onclick=()=>{if(!available)return;ratings[slides[index][0]]=name;save();update()};
+ $("choices").append(b);return b;
+});
+function update(){
+ const choice=ratings[slides[index][0]];
+ const n=Object.keys(ratings).length;
+ $("count").textContent=n+" / "+slides.length+" rated";
+ $("progress").value=n;
+ $("current").textContent=choice||"Unrated";
+ $("current").style.color=tones[names.indexOf(choice)]||"";
+ $("clear").hidden=!choice;
+ buttons.forEach((b,i)=>{b.setAttribute("aria-pressed",String(choice===names[i]));b.disabled=!available});
+ rows.forEach((b,i)=>{
+  const val=ratings[slides[i][0]], label=b.querySelector(".answer");
+  label.textContent=val||"Unrated";label.style.color=tones[names.indexOf(val)]||"";
+  b.setAttribute("aria-current",String(index===i));
+ });
+ if(local&&n)$("saveText").textContent="Saved in this browser";
+}
+function show(i){
+ if(i<0||i>=slides.length)return;
+ index=i;const [file,name]=slides[i];
+ $("title").textContent=name;
+ $("position").textContent=(i+1)+" / "+slides.length;
+ $("prev").disabled=i===0;$("next").disabled=i===slides.length-1;
+ const img=$("photo");available=false;$("expand").disabled=true;img.hidden=true;$("missing").hidden=true;
+ img.onload=()=>{available=true;img.hidden=false;$("expand").disabled=false;update()};
+ img.onerror=()=>{$("missing").textContent="Preview unavailable. Check the local path for "+file+"."; $("missing").hidden=false;available=false;update()};
+ img.alt=name;img.src=batch.folder+file;update();
+}
+$("clear").onclick=()=>{delete ratings[slides[index][0]];save();update()};
+$("prev").onclick=()=>show(index-1);$("next").onclick=()=>show(index+1);
+$("expand").onclick=()=>{$("large").src=$("photo").src;$("large").alt=$("photo").alt;$("zoom").showModal()};
+$("close").onclick=()=>$("zoom").close();
+document.addEventListener("keydown",e=>{
+ if($("zoom").open||e.altKey||e.metaKey||e.ctrlKey)return;
+ if(e.key==="ArrowRight")show(index+1);
+ if(e.key==="ArrowLeft")show(index-1);
+});
+$("export").onclick=()=>{
+ const lines=["Arrakis — "+batch.title+" review",batch.source,new Date().toLocaleString(),$("count").textContent,"",
+ ...slides.map(([f,n],i)=>(i+1)+". "+n+" — "+(ratings[f]||"Unrated")+"  ("+f+")")];
+ const link=document.createElement("a");link.href=URL.createObjectURL(new Blob(["\uFEFF"+lines.join("\r\n")],{type:"text/plain;charset=utf-8"}));
+ link.download="Arrakis-"+batch.id+"-ratings.txt";document.body.append(link);link.click();link.remove();setTimeout(()=>URL.revokeObjectURL(link.href),5000);
+};
+show(0);
+</script></body></html>
+
+
+
+
+
+
