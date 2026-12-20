@@ -1,0 +1,66 @@
+{
+  "title": "People and daily life",
+  "intro": "Quiet arrivals, routine activity and dense occasions have different rhythms. Reuse silhouettes at distance; animate a handful of near figures, then add crowd density only where the story needs it.",
+  "cards": [
+    {
+      "id": "crowd-1",
+      "title": "Quiet Arrivals",
+      "kicker": "Low motion / a few near actors",
+      "summary": "Put family-size groups between customs and the outside mini-market. Use hand-carried cases and bundles rather than long lines of identical silhouettes.",
+      "trade": "Reads as a journey through the district; needs a ground insert if small in the aerial view.",
+      "check": "Check two seconds at playback speed from the pilot shot and a separate ground viewpoint. Confirm crowds read at the intended distance, avoid visible loops, preserve aisles, and never cross freight paths.",
+      "images": [
+        {
+          "file": "art/crowd-1.svg",
+          "caption": "Placement and pose clusters, drawn as concept markers."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Blender manual: reusable instances",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/instances.html"
+        }
+      ]
+    },
+    {
+      "id": "crowd-2",
+      "title": "Pilgrim Gathering",
+      "kicker": "Tightly grouped event crowd",
+      "summary": "Cluster people shoulder-to-shoulder in several facing banks near Alia’s ledge, with protected gaps on the central and side routes. Outside the court, return to human-scale quiet pockets.",
+      "trade": "Clearest major event impression, but the densest near figures need careful spacing and more distinct poses.",
+      "check": "Check two seconds at playback speed from the pilot shot and a separate ground viewpoint. Confirm crowds read at the intended distance, avoid visible loops, preserve aisles, and never cross freight paths.",
+      "images": [
+        {
+          "file": "art/crowd-2.svg",
+          "caption": "Placement and pose clusters, drawn as concept markers."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Blender manual: reusable instances",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/instances.html"
+        }
+      ]
+    },
+    {
+      "id": "crowd-3",
+      "title": "Dusk Street Routine",
+      "kicker": "Micro-actions under shade",
+      "summary": "Animate a few vendors folding cloth, travelers pausing in shade and residents returning through recessed doors. Use distant shared static silhouettes elsewhere.",
+      "trade": "Feels lived in without crowding the flight view. Too many animated objects compete with the people you want the audience to notice.",
+      "check": "Check two seconds at playback speed from the pilot shot and a separate ground viewpoint. Confirm crowds read at the intended distance, avoid visible loops, preserve aisles, and never cross freight paths.",
+      "images": [
+        {
+          "file": "art/crowd-3.svg",
+          "caption": "Placement and pose clusters, drawn as concept markers."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Blender manual: reusable instances",
+          "url": "https://docs.blender.org/manual/en/4.5/modeling/geometry_nodes/instances.html"
+        }
+      ]
+    }
+  ]
+}

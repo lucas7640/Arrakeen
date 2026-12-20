@@ -1,0 +1,10 @@
+{
+  "clear_width_m": 12,
+  "lot_depth_m": 25,
+  "civic_reserve_m": 52,
+  "endpoint_reserve_m": 24,
+  "routes": {
+    "gate": [[0,0],[-180,-40],[-300,90],[-540,-125]],
+    "landing": [[0,0],[190,35],[370,10],[585,253]]
+  }
+}

@@ -1,0 +1,90 @@
+{
+  "title": "Apartments first",
+  "intro": "Three connected complexes, not scattered small houses. Thick-looking walls, tan/sand/brown only, recessed entries and roofs stepped around shade. Compare the plans and elevations at matching scales.",
+  "cards": [
+    {
+      "id": "apt-mesa",
+      "title": "Courtyard Mesa",
+      "kicker": "36 × 42 m · 3–4 floors",
+      "summary": "A near-closed block around a 12 × 18 m court. One recessed entry joins the shaded side lane; the other joins the market street.",
+      "trade": "Most continuous shade and easiest kit to repeat. The aerial silhouette needs two terrace setbacks so it does not look like a solid slab.",
+      "check": "Trace both entries and entrances around the court at eye height; check midday shade and an unchanged flight frame.",
+      "images": [
+        {
+          "file": "art/apt-mesa-plan.svg",
+          "caption": "District plot at common scale; nominal concept dimensions."
+        },
+        {
+          "file": "art/apt-mesa-street.svg",
+          "caption": "Street elevation at common height guide; shaded openings are diagrammatic."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Private concept reference (omitted)",
+          "url": "[private reference omitted]"
+        },
+        {
+          "label": "Puggioni’s original illustration",
+          "url": "https://paolopuggioni.artstation.com/projects/blK6Oo"
+        }
+      ]
+    },
+    {
+      "id": "apt-fingers",
+      "title": "Terraced Fingers",
+      "kicker": "42 × 48 m · 3–5 floors",
+      "summary": "Three roof ridges join a solid uphill spine. Two pocket courts step down toward the market with a covered cross-gallery.",
+      "trade": "Most distinctive roofline and easiest to fit a sloping district. More level changes; a step-free entry from the street needs its own test.",
+      "check": "Use the same street angle as A and C. Trace a continuous route to both pockets and confirm upper terraces don't become public shortcuts.",
+      "images": [
+        {
+          "file": "art/apt-fingers-plan.svg",
+          "caption": "District plot at common scale; nominal concept dimensions."
+        },
+        {
+          "file": "art/apt-fingers-street.svg",
+          "caption": "Street elevation at common height guide; shaded openings are diagrammatic."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Private concept reference (omitted)",
+          "url": "[private reference omitted]"
+        },
+        {
+          "label": "Puggioni’s original illustration",
+          "url": "https://paolopuggioni.artstation.com/projects/blK6Oo"
+        }
+      ]
+    },
+    {
+      "id": "apt-arcade",
+      "title": "Split-Court Arcade",
+      "kicker": "48 × 54 m · 4–5 floors",
+      "summary": "A through-arcade joins two courts and feeds a shopfront edge. Put public circulation in the middle and private entrances behind deep reveals.",
+      "trade": "Most adaptable at market junctions, but avoid overbuilding frontage on the quiet side. Keep a clear spine through both courts.",
+      "check": "Look down the through-arcade at pedestrian eye height and confirm the next street remains visible at dusk; compare roof mass with the other two.",
+      "images": [
+        {
+          "file": "art/apt-arcade-plan.svg",
+          "caption": "District plot at common scale; nominal concept dimensions."
+        },
+        {
+          "file": "art/apt-arcade-street.svg",
+          "caption": "Street elevation at common height guide; shaded openings are diagrammatic."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Private concept reference (omitted)",
+          "url": "[private reference omitted]"
+        },
+        {
+          "label": "Puggioni’s original illustration",
+          "url": "https://paolopuggioni.artstation.com/projects/blK6Oo"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "title": "Five-minute ornithopter edit",
+  "intro": "Two alternate editorial orders. The original camera and route remain read-only. Follow the fly-through with ground-level pilgrim scenes and a build-history chapter using same-angle iterations, including rejected layouts.",
+  "cards": [
+    {
+      "id": "flight-1",
+      "title": "Approach → Arrive",
+      "kicker": "5:00 editorial plan, not a built path",
+      "summary": "0:00–0:35 dunes and escort; 0:35–1:15 plateau wall and gate; 1:15–2:03 gate road and markets; 2:03–2:52 temple, Keep and palace; 2:52–4:00 port and touchdown; 4:00–5:00 apartments, escort and pull-away.",
+      "trade": "The gate-to-temple route becomes the story. If the port is visible earlier, don’t manufacture a continuous route just to fit the edit.",
+      "check": "Mark what the saved route actually reveals and when. If order differs, recut footage or use a separately labeled view rather than moving the current camera. Check screen scale, readable canopy gaps and all aircraft clearance. Export dated matching frames for the later build-history chapter.",
+      "images": [
+        {
+          "file": "art/flight-1.svg",
+          "caption": "Timeline bars total 300 seconds; no Blender render timings asserted."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Patrice Vermette on Dune’s practical ornithopter",
+          "url": "https://www.pushing-pixels.org/2024/04/10/production-design-of-dune-interview-with-patrice-vermette.html"
+        }
+      ]
+    },
+    {
+      "id": "flight-2",
+      "title": "Skyline → Street Network",
+      "kicker": "5:00 editorial plan, not a built path",
+      "summary": "0:00–0:30 sunset, low desert; 0:30–1:07 cross the wall; 1:07–1:52 civic skyline first; 1:52–2:46 branching streets and markets; 2:46–3:56 octagon and transport; 3:56–5:00 wall and city receding.",
+      "trade": "The skyline gives orientation before small details. Viewers may need a separate establishing inset to understand how the markets connect back to the gate.",
+      "check": "Mark what the saved route actually reveals and when. If order differs, recut footage or use a separately labeled view rather than moving the current camera. Check screen scale, readable canopy gaps and all aircraft clearance. Export dated matching frames for the later build-history chapter.",
+      "images": [
+        {
+          "file": "art/flight-2.svg",
+          "caption": "Timeline bars total 300 seconds; no Blender render timings asserted."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Patrice Vermette on Dune’s practical ornithopter",
+          "url": "https://www.pushing-pixels.org/2024/04/10/production-design-of-dune-interview-with-patrice-vermette.html"
+        }
+      ]
+    }
+  ]
+}

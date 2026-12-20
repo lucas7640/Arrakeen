@@ -1,0 +1,66 @@
+{
+  "title": "Octagonal spaceport",
+  "intro": "Compare the same functional pieces, not different planets: inward-facing pads, clear public crossing, rear freight, and a berth for the hero transport. Operator precedent supports separate human and hangar scale, not our shape or dimensions.",
+  "cards": [
+    {
+      "id": "port-1",
+      "title": "Full Octagon",
+      "kicker": "Eight inward-facing pads, concept",
+      "summary": "Strong circular order from the ornithopter. Customs at the city edge, cargo on the outer edge, and a distinct transport berth beyond the polygon.",
+      "trade": "Clearest aerial geometry. Can bottleneck if people, tugs and carts enter the same inner ring.",
+      "check": "In the test copy overlay hero and escort swept wing envelopes, ship path and extended feet. Fit both 350 m and 500 m lengths, check approach and dust occlusion from cockpit, and verify passenger/freight routes separately.",
+      "images": [
+        {
+          "file": "art/port-1.svg",
+          "caption": "Top-down option with passenger, cargo and transport separation."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Spaceport America operator: hangar, astronaut and crew zones",
+          "url": "https://brochure.virgingalactic.com/preflight/"
+        }
+      ]
+    },
+    {
+      "id": "port-2",
+      "title": "Split Octagon",
+      "kicker": "Two pad arcs and a protected central axis",
+      "summary": "Keep the enclosing outline but break the pads into opposing arcs around a protected customs approach. Move the oversized berth beyond the freight-side arc.",
+      "trade": "Best visible separation. Slightly weaker ring silhouette and fewer pad positions.",
+      "check": "In the test copy overlay hero and escort swept wing envelopes, ship path and extended feet. Fit both 350 m and 500 m lengths, check approach and dust occlusion from cockpit, and verify passenger/freight routes separately.",
+      "images": [
+        {
+          "file": "art/port-2.svg",
+          "caption": "Top-down option with passenger, cargo and transport separation."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Spaceport America operator: hangar, astronaut and crew zones",
+          "url": "https://brochure.virgingalactic.com/preflight/"
+        }
+      ]
+    },
+    {
+      "id": "port-3",
+      "title": "Tangent Terminal",
+      "kicker": "Pad ring with offset customs",
+      "summary": "Use one uninterrupted landing ring and set customs, arrival court and mini-market along a passenger tangent. A rear service road reaches the detached transport berth.",
+      "trade": "Most expansion room for a large ship. Longer walk from the far side of the pad ring.",
+      "check": "In the test copy overlay hero and escort swept wing envelopes, ship path and extended feet. Fit both 350 m and 500 m lengths, check approach and dust occlusion from cockpit, and verify passenger/freight routes separately.",
+      "images": [
+        {
+          "file": "art/port-3.svg",
+          "caption": "Top-down option with passenger, cargo and transport separation."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Spaceport America operator: hangar, astronaut and crew zones",
+          "url": "https://brochure.virgingalactic.com/preflight/"
+        }
+      ]
+    }
+  ]
+}

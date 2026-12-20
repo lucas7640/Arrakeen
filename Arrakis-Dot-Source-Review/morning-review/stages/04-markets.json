@@ -1,0 +1,66 @@
+{
+  "title": "Gate-to-temple markets",
+  "intro": "Pick a market rhythm without changing the protected wall-to-temple axis. Put mini-markets on the city side of spaceport customs; show a public route and a separate freight/service route.",
+  "cards": [
+    {
+      "id": "market-1",
+      "title": "Shaded Procession",
+      "kicker": "10–12 m public spine, concept",
+      "summary": "One bent but legible route from the wall gate through three recessed bazaars to the temple. Repeat shaded arcades with short light breaks.",
+      "trade": "Easiest to navigate and film, but repetition needs changes in canopy length and court rhythm.",
+      "check": "Trace the continuous main route at eye height. Check high-sun shade and sunset readability. Exclude crowds and loading from the reserved pedestrian strip.",
+      "images": [
+        {
+          "file": "art/market-1.svg",
+          "caption": "Plan schematic with public path and service positions."
+        }
+      ],
+      "refs": [
+        {
+          "label": "UNESCO: Tabriz interconnected covered market complex",
+          "url": "https://whc.unesco.org/en/list/1346/"
+        }
+      ]
+    },
+    {
+      "id": "market-2",
+      "title": "Linked Courtyard Bazaar",
+      "kicker": "22–32 m side courts, concept",
+      "summary": "Alternate three deep-shade courts off a direct walking lane. Let the open center of each court frame a distinct stall cluster.",
+      "trade": "More episodic and varied; side courts can confuse navigation if the next route marker is hidden.",
+      "check": "Trace the continuous main route at eye height. Check high-sun shade and sunset readability. Exclude crowds and loading from the reserved pedestrian strip.",
+      "images": [
+        {
+          "file": "art/market-2.svg",
+          "caption": "Plan schematic with public path and service positions."
+        }
+      ],
+      "refs": [
+        {
+          "label": "UNESCO: Tabriz interconnected covered market complex",
+          "url": "https://whc.unesco.org/en/list/1346/"
+        }
+      ]
+    },
+    {
+      "id": "market-3",
+      "title": "Terrace Market",
+      "kicker": "Two public levels with a level bypass",
+      "summary": "A level pedestrian spine continues to the temple, with a shaded upper gallery for overlooks and lower freight access behind shops.",
+      "trade": "Best vertical texture from the aircraft, most stair and ramp checks on foot.",
+      "check": "Trace the continuous main route at eye height. Check high-sun shade and sunset readability. Exclude crowds and loading from the reserved pedestrian strip.",
+      "images": [
+        {
+          "file": "art/market-3.svg",
+          "caption": "Plan schematic with public path and service positions."
+        }
+      ],
+      "refs": [
+        {
+          "label": "UNESCO: Tabriz interconnected covered market complex",
+          "url": "https://whc.unesco.org/en/list/1346/"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,102 @@
+{
+  "title": "City at three scales",
+  "intro": "The city map frame and 2-mile bar stay fixed across 4, 5 and 6 mile radius studies. The 15-mile dome is outside this crop. Pair any city with any apartment option; the examples simply show how city, district and street scale stack. Keep the civic core and wall-to-temple route, not silo nodes.",
+  "cards": [
+    {
+      "id": "city-petri",
+      "title": "Compact Petri",
+      "kicker": "4 mile radius audition",
+      "summary": "Three main forks curl around close court neighborhoods. Keep two lateral loops open and leave one broad sand wedge so the center reads.",
+      "trade": "Strong gate-to-temple focus, but easier to lose a sense of a million-person city. Test capacity through apartment floor area, not by adding tiny homes.",
+      "check": "On a separate blockout, show the wall gate, three or more market stops and the temple on one traceable route. Check port access, airside separation and flight corridor against measured local geometry. Keep the camera and shot intact. Save matched aerial and street views, including rejected versions, for the build-history chapter.",
+      "images": [
+        {
+          "file": "art/city-petri.svg",
+          "caption": "Fixed plan scale at all three city sizes. Block footprints and wall-gate positions are schematic."
+        },
+        {
+          "file": "art/apt-mesa-plan.svg",
+          "caption": "One plausible district pairing at the common 60 × 60 m scale; mixes are allowed."
+        },
+        {
+          "file": "art/apt-mesa-street.svg",
+          "caption": "Street scale. Preserve thick shade and linked tan apartment masses across any city option."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Tero et al.: branching network precedent, not the city plan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093467/"
+        },
+        {
+          "label": "Private concept reference (omitted)",
+          "url": "[private reference omitted]"
+        }
+      ]
+    },
+    {
+      "id": "city-fan",
+      "title": "Branching Fan",
+      "kicker": "5 mile radius working baseline",
+      "summary": "Five unequal arms branch from the temple and castle. The market road stays continuous and visibly strongest. Cross-links stitch the outer districts together.",
+      "trade": "Best balance of legibility and organic scale. Avoid letting equally wide branches compete with the main processional route.",
+      "check": "On a separate blockout, show the wall gate, three or more market stops and the temple on one traceable route. Check port access, airside separation and flight corridor against measured local geometry. Keep the camera and shot intact. Save matched aerial and street views, including rejected versions, for the build-history chapter.",
+      "images": [
+        {
+          "file": "art/city-fan.svg",
+          "caption": "Fixed plan scale at all three city sizes. Block footprints and wall-gate positions are schematic."
+        },
+        {
+          "file": "art/apt-fingers-plan.svg",
+          "caption": "One plausible district pairing at the common 60 × 60 m scale; mixes are allowed."
+        },
+        {
+          "file": "art/apt-fingers-street.svg",
+          "caption": "Street scale. Preserve thick shade and linked tan apartment masses across any city option."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Tero et al.: branching network precedent, not the city plan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093467/"
+        },
+        {
+          "label": "Private concept reference (omitted)",
+          "url": "[private reference omitted]"
+        }
+      ]
+    },
+    {
+      "id": "city-beaded",
+      "title": "Wide Beaded Network",
+      "kicker": "6 mile radius stress test",
+      "summary": "Six outer districts group around major routes, with open desert between them. Use denser apartment hubs near stops, not an even blanket of houses.",
+      "trade": "Most expansive aerial rhythm, but longer travel gaps. Re-check population capacity, transport links, wall placement and flight visibility without moving the flight.",
+      "check": "On a separate blockout, show the wall gate, three or more market stops and the temple on one traceable route. Check port access, airside separation and flight corridor against measured local geometry. Keep the camera and shot intact. Save matched aerial and street views, including rejected versions, for the build-history chapter.",
+      "images": [
+        {
+          "file": "art/city-beaded.svg",
+          "caption": "Fixed plan scale at all three city sizes. Block footprints and wall-gate positions are schematic."
+        },
+        {
+          "file": "art/apt-arcade-plan.svg",
+          "caption": "One plausible district pairing at the common 60 × 60 m scale; mixes are allowed."
+        },
+        {
+          "file": "art/apt-arcade-street.svg",
+          "caption": "Street scale. Preserve thick shade and linked tan apartment masses across any city option."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Tero et al.: branching network precedent, not the city plan",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/20093467/"
+        },
+        {
+          "label": "Private concept reference (omitted)",
+          "url": "[private reference omitted]"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "title": "Alia’s tower and Paul’s palace",
+  "intro": "Six independently rateable silhouettes. All height and footprint labels are exploratory. The paired scale studies do not lock a combination. Alia’s projecting ledge faces a rounded-rectangle courtyard. Keep its details open for the design drawing; the 40 m and 100 m markers are only sightline studies.",
+  "cards": [
+    {
+      "id": "alia-needle",
+      "title": "Alia: Notched Needle",
+      "kicker": "135 m tower · 26 × 34 m base · exploratory",
+      "summary": "A slim shaft with a deep notch and a straight, sheltered walk-out from the lift and stair core.",
+      "trade": "Strongest isolated silhouette. The small notch may disappear at pilot distance.",
+      "check": "Walk the temple-to-ledge route, including lift/stair, sheltered approach and parapet. Compare a 40 m and a 100 m ledge in the same rounded-rectangle court; neither is chosen. Check sight rays from near, middle, rear and both side pockets and face readability from a separate ground view. Wait for the design drawing.",
+      "images": [
+        {
+          "file": "art/civic-needle-pair.svg",
+          "caption": "Alia at left and Paul at right, same elevation ruler across all three pairs. Pairings are examples, not bundles."
+        },
+        {
+          "file": "art/civic-needle-court.svg",
+          "caption": "Proposed route and sight-ray positions, not a measured visibility result."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Puggioni illustration, light and layered masses only",
+          "url": "https://paolopuggioni.artstation.com/projects/blK6Oo"
+        },
+        {
+          "label": "St Peter’s Square, colonnade precedent only, not an oval plan",
+          "url": "https://www.basilicasanpietro.va/en/san-pietro/the-square/"
+        }
+      ]
+    },
+    {
+      "id": "paul-needle",
+      "title": "Paul: Diagonal Gate",
+      "kicker": "90 m high · 75 × 42 m base · exploratory",
+      "summary": "A narrow tall gateway framed by inward-slanting buttresses. One broad axial stair divided by two landings.",
+      "trade": "The entry reads head-on. Its court edge is less shaded than the other two.",
+      "check": "View the diagonal silhouette and stair approach from the existing shot and a separate street view. Check walkable landings in the blockout, and leave the temple/castle axis and aircraft corridor unchanged. No larger second pyramid.",
+      "images": [
+        {
+          "file": "art/civic-needle-pair.svg",
+          "caption": "Alia at left and Paul at right, same elevation ruler across all three pairs. Pairings are examples, not bundles."
+        }
+      ],
+      "refs": [
+        {
+          "label": "1 Kings 6, textual porch-to-sanctuary sequence",
+          "url": "https://bible.usccb.org/bible/1kings/6"
+        }
+      ]
+    },
+    {
+      "id": "alia-twin",
+      "title": "Alia: Twin Piers",
+      "kicker": "145 m tower · 40 × 28 m base · exploratory",
+      "summary": "Asymmetric slabs leave a tall vertical slot. A ledge bridges them and then projects toward the court. Two approaches connect to a sheltered gallery.",
+      "trade": "The slot separates this landmark from the palace, but may visually close from an oblique cockpit angle.",
+      "check": "Walk the temple-to-ledge route, including lift/stair, sheltered approach and parapet. Compare a 40 m and a 100 m ledge in the same rounded-rectangle court; neither is chosen. Check sight rays from near, middle, rear and both side pockets and face readability from a separate ground view. Wait for the design drawing.",
+      "images": [
+        {
+          "file": "art/civic-twin-pair.svg",
+          "caption": "Alia at left and Paul at right, same elevation ruler across all three pairs. Pairings are examples, not bundles."
+        },
+        {
+          "file": "art/civic-twin-court.svg",
+          "caption": "Proposed route and sight-ray positions, not a measured visibility result."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Puggioni illustration, light and layered masses only",
+          "url": "https://paolopuggioni.artstation.com/projects/blK6Oo"
+        },
+        {
+          "label": "St Peter’s Square, colonnade precedent only, not an oval plan",
+          "url": "https://www.basilicasanpietro.va/en/san-pietro/the-square/"
+        }
+      ]
+    },
+    {
+      "id": "paul-twin",
+      "title": "Paul: Switchback Palace",
+      "kicker": "105 m high · 68 × 38 m base · exploratory",
+      "summary": "Offset diagonal volumes with two visible side stairs meeting at a raised gate.",
+      "trade": "More depth and procession, but the split stair is less obvious head-on.",
+      "check": "View the diagonal silhouette and stair approach from the existing shot and a separate street view. Check walkable landings in the blockout, and leave the temple/castle axis and aircraft corridor unchanged. No larger second pyramid.",
+      "images": [
+        {
+          "file": "art/civic-twin-pair.svg",
+          "caption": "Alia at left and Paul at right, same elevation ruler across all three pairs. Pairings are examples, not bundles."
+        }
+      ],
+      "refs": [
+        {
+          "label": "1 Kings 6, textual porch-to-sanctuary sequence",
+          "url": "https://bible.usccb.org/bible/1kings/6"
+        }
+      ]
+    },
+    {
+      "id": "alia-monolith",
+      "title": "Alia: Sculpted Monolith",
+      "kicker": "125 m tower · 42 × 30 m base · exploratory",
+      "summary": "A rounded rectangular shaft with a scooped corner and a projecting wedge. A side bridge joins the temple to the core before the walk-out.",
+      "trade": "The solid mass survives distance; check the carved platform does not hide Alia from the near side.",
+      "check": "Walk the temple-to-ledge route, including lift/stair, sheltered approach and parapet. Compare a 40 m and a 100 m ledge in the same rounded-rectangle court; neither is chosen. Check sight rays from near, middle, rear and both side pockets and face readability from a separate ground view. Wait for the design drawing.",
+      "images": [
+        {
+          "file": "art/civic-monolith-pair.svg",
+          "caption": "Alia at left and Paul at right, same elevation ruler across all three pairs. Pairings are examples, not bundles."
+        },
+        {
+          "file": "art/civic-monolith-court.svg",
+          "caption": "Proposed route and sight-ray positions, not a measured visibility result."
+        }
+      ],
+      "refs": [
+        {
+          "label": "Puggioni illustration, light and layered masses only",
+          "url": "https://paolopuggioni.artstation.com/projects/blK6Oo"
+        },
+        {
+          "label": "St Peter’s Square, colonnade precedent only, not an oval plan",
+          "url": "https://www.basilicasanpietro.va/en/san-pietro/the-square/"
+        }
+      ]
+    },
+    {
+      "id": "paul-monolith",
+      "title": "Paul: Folded Ridge Palace",
+      "kicker": "115 m high · 65 × 36 m base · exploratory",
+      "summary": "A narrow folded silhouette with three visible stair flights and a high, deeply recessed entry.",
+      "trade": "Strongest diagonals and narrowest footprint. Needs the most careful stair and landing blockout.",
+      "check": "View the diagonal silhouette and stair approach from the existing shot and a separate street view. Check walkable landings in the blockout, and leave the temple/castle axis and aircraft corridor unchanged. No larger second pyramid.",
+      "images": [
+        {
+          "file": "art/civic-monolith-pair.svg",
+          "caption": "Alia at left and Paul at right, same elevation ruler across all three pairs. Pairings are examples, not bundles."
+        }
+      ],
+      "refs": [
+        {
+          "label": "1 Kings 6, textual porch-to-sanctuary sequence",
+          "url": "https://bible.usccb.org/bible/1kings/6"
+        }
+      ]
+    }
+  ]
+}

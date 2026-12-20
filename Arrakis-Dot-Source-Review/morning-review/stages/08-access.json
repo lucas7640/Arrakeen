@@ -1,0 +1,78 @@
+{
+  "title": "Alia ledge: access and sightlines",
+  "intro": "The rounded-rectangle court is fixed design direction. Ledge height and form are not. Preserve one front public corridor and separate the private temple-to-ledge route from crowd circulation. None of this is an accessibility or code determination.",
+  "cards": [
+    {
+      "id": "access-1",
+      "title": "40 m ledge study",
+      "kicker": "Lower height trial · not approved",
+      "summary": "Try a straight walk from a protected stair/lift core through a short vestibule onto a projecting stage. Check back rows and nearby steep upward angles.",
+      "trade": "Likely easier to read human scale than the higher study, but might blend into the temple from the air.",
+      "check": "Use eye-height markers in the near row, rear center and both corners; trace rays to the standing speaker, not the slab. Check parapet occlusion, shadows, full walk-out and staging clearance. For a wider geometry comparison, keep the same court and view positions.",
+      "images": [
+        {
+          "file": "art/access-1.svg",
+          "caption": "Concept section only, with approximate relative elevations; not a calculated sightline proof."
+        }
+      ],
+      "refs": [
+        {
+          "label": "St Peter’s Square: enclosing colonnades only",
+          "url": "https://www.basilicasanpietro.va/en/san-pietro/the-square/"
+        },
+        {
+          "label": "Blender camera and viewport framing",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cameras.html"
+        }
+      ]
+    },
+    {
+      "id": "access-2",
+      "title": "100 m ledge study",
+      "kicker": "Higher height trial · not approved",
+      "summary": "Try dual protected approaches into a larger ledge. Mark a potential separate ground insert or closer speaker view as editorial, not part of the fixed flight.",
+      "trade": "Stronger tower scale; faces and gestures can become unreadable at courtyard distance. Parapet or platform underside may hide the speaker.",
+      "check": "Use eye-height markers in the near row, rear center and both corners; trace rays to the standing speaker, not the slab. Check parapet occlusion, shadows, full walk-out and staging clearance. For a wider geometry comparison, keep the same court and view positions.",
+      "images": [
+        {
+          "file": "art/access-2.svg",
+          "caption": "Concept section only, with approximate relative elevations; not a calculated sightline proof."
+        }
+      ],
+      "refs": [
+        {
+          "label": "St Peter’s Square: enclosing colonnades only",
+          "url": "https://www.basilicasanpietro.va/en/san-pietro/the-square/"
+        },
+        {
+          "label": "Blender camera and viewport framing",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cameras.html"
+        }
+      ]
+    },
+    {
+      "id": "access-3",
+      "title": "Sheltered projecting gallery",
+      "kicker": "Height and form open for the design drawing",
+      "summary": "Try an offset side bridge into a turning vestibule and a wider projecting gallery. Use a thin shade lip and minimal side walls so the speaker can stand near the front.",
+      "trade": "Best covered access, but the shade lip, side projection or near wall may block diagonal views. Don’t commit to a height or a form before the drawing.",
+      "check": "Use eye-height markers in the near row, rear center and both corners; trace rays to the standing speaker, not the slab. Check parapet occlusion, shadows, full walk-out and staging clearance. For a wider geometry comparison, keep the same court and view positions.",
+      "images": [
+        {
+          "file": "art/access-3.svg",
+          "caption": "Concept section only, with approximate relative elevations; not a calculated sightline proof."
+        }
+      ],
+      "refs": [
+        {
+          "label": "St Peter’s Square: enclosing colonnades only",
+          "url": "https://www.basilicasanpietro.va/en/san-pietro/the-square/"
+        },
+        {
+          "label": "Blender camera and viewport framing",
+          "url": "https://docs.blender.org/manual/en/4.5/render/cameras.html"
+        }
+      ]
+    }
+  ]
+}
