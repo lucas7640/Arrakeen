@@ -25,3 +25,12 @@ A separate basic city and color study added denser connected housing, market str
 A separate Arrakis_Port_Touchdown.blend stages a very large transport beside the ports. Its 500 m length is a provisional design choice, not a fixed user-specified dimension. The short pilot clip visibly shows the descent and contact. Codex reports a 7,200-frame conservative geometric check with at least 90.5 m to the moving ship and 29.6 m to static terrain after allowances. The full five-minute movie has not been rendered.
 
 The landing is a basic vertical animation with static standards and a pad color cue; dust, sound, retracting legs and moving troops are not implemented. An Alia tower and walk-out-route check is underway in a separate pass. Scene files, clips and reference art remain local and are not included in this repository.
+## 2026-12-20 — New layout, pilot and design review
+
+The user's new sketch is the current layout guide. North is at the top: the mountain range should be west and north, the smaller ridge east, the castle central and the gate south. Keep the liked ridges, fit walls between them, and check terrain, route and flight together. Codex plans the main port in the southeast on a new copy.
+
+Dot's reviewed directions include the Split Octagon port, Branching Fan, Alia's Notched Needle, the Courtyard Mesa, Terraced Fingers and Split-Court Arcade apartments, Shaded Procession, Terrace Market and Diagonal Gate palace. A dense, continuous gate-to-temple pilot is planned using Dot's revised road system; check entrances, walkability, overlaps and cockpit views before extending it.
+
+The user confirmed traditional desert wind-ventilation towers as the intended reference and wants some added. Trial a few roof- or wall-integrated barjeels while keeping lanes clear. The proposed dimensions are visual starting points, not validated engineering. The high tower ledge remains a study pending the user's drawing and sightline checks.
+
+Status: Codex has acknowledged these requests and is working on them. The new layout, tower geometry, final checkpoint and checks remain unverified here. Preserve earlier files and the flight. After a substantial batch, provide a visual review with the five clickable ratings.
