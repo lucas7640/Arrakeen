@@ -1,0 +1,16 @@
+{
+  "paths": 9642,
+  "nodes": 6550,
+  "components": 1,
+  "destinations": 405,
+  "km": {
+    "main": 269.641,
+    "industrial": 26.311,
+    "trail": 1120.296
+  },
+  "dangling": [],
+  "bad_sites": [],
+  "disconnected": [],
+  "duplicate_or_unregistered_intersection": false,
+  "errors": 0
+}

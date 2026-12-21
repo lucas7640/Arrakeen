@@ -1,0 +1,21 @@
+{
+  "file": "Arrakis_1_26_0_Transit.blend",
+  "sha256": "2816bf548fede3f0a1f8c082c097ea58ee568ad6b9e6bb2aa116406e916dda8c",
+  "inherited_animation_sha256": "f0886962deaf1a3df45ba2cf83f19e4c4ca00666ffe9d21860511cbac80982b6",
+  "actions": 107,
+  "camera": "01 \u2022 Out of the storm",
+  "markers": 38,
+  "modified_baseline_meshes": [],
+  "unchanged_baseline_meshes": 4758,
+  "Drays": {
+    "civic": 20,
+    "service": 13,
+    "royal": 7
+  },
+  "Dray_src_sha256": "48e9a578cb08b480fd28ec4256d36f550325ebe2014ab8997b43a7e9c678489d",
+  "flight": {
+    "paths": 6,
+    "frames": 5760,
+    "Dray_clearance_vertical_m": 19.88
+  }
+}

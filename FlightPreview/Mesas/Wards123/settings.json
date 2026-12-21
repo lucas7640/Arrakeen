@@ -1,0 +1,87 @@
+{
+ "seed": 12341,
+ "radii": [
+  1600,
+  3400,
+  5450,
+  6970
+ ],
+ "feather": [
+  510,
+  690,
+  740,
+  750
+ ],
+ "density": [
+  0.99,
+  0.99,
+  0.92,
+  0.77,
+  0.45
+ ],
+ "variation": 0.96,
+ "zone_seed": [
+  77,
+  31,
+  47,
+  41,
+  59
+ ],
+ "weights": [
+  [
+   25,
+   35,
+   10,
+   20,
+   5,
+   5
+  ],
+  [
+   30,
+   45,
+   5,
+   5,
+   10,
+   5
+  ],
+  [
+   65,
+   15,
+   5,
+   5,
+   5,
+   5
+  ],
+  [
+   75,
+   8,
+   5,
+   2,
+   5,
+   5
+  ],
+  [
+   70,
+   5,
+   5,
+   0,
+   10,
+   10
+  ]
+ ],
+ "categories": [
+  "Home",
+  "Trade",
+  "Watch",
+  "Public",
+  "Works",
+  "Utility"
+ ],
+ "districts": [
+  "Palace",
+  "Commercial",
+  "Residential",
+  "Outer villages",
+  "Remote settlements"
+ ]
+}
