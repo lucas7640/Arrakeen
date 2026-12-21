@@ -1,0 +1,122 @@
+{
+  "file": "Arrakis_1_27_0_High_Harbour.blend",
+  "sha256": "65ba6e78208d09a784a3b9b8cf9215d7f13945c6ddd81fd82ee70deca2ad2b8e",
+  "inherited_animation_sha256": "f0886962deaf1a3df45ba2cf83f19e4c4ca00666ffe9d21860511cbac80982b6",
+  "actions": 107,
+  "camera": "01 \u2022 Out of the storm",
+  "markers": 38,
+  "modified_baseline_meshes": [
+    "Gates \u2022 customs depot | Pale dune plaster",
+    "Gates \u2022 customs depot | Saffron lining",
+    "Guild | 0 | Basalt",
+    "Guild | 0 | Bronze",
+    "Guild | 0 | Ochre",
+    "Guild | 0 | Port beacons",
+    "Guild | 0 | Slate",
+    "Guild | 3 | Basalt",
+    "Guild | 3 | Bronze",
+    "Guild | 3 | Ivory",
+    "Guild | 3 | Port beacons",
+    "Guild | 3 | Slate",
+    "Guild \u2022 great landing grounds | Basalt",
+    "Guild \u2022 great landing grounds | Carbon steel",
+    "Guild \u2022 great landing grounds | Chalk coping",
+    "Guild \u2022 great landing grounds | Dust limestone",
+    "Guild \u2022 great landing grounds | Gold inlay",
+    "Guild \u2022 great landing grounds | Landing \u2022 ice",
+    "Guild \u2022 great landing grounds | Niche lamp",
+    "Guild \u2022 great landing grounds | Saffron lining",
+    "Guild \u2022 great landing grounds | Slate",
+    "Octagon \u2022 passenger field | Basalt",
+    "Octagon \u2022 passenger field | Carbon steel",
+    "Octagon \u2022 passenger field | Chalk coping",
+    "Octagon \u2022 passenger field | Dust limestone",
+    "Octagon \u2022 passenger field | Gold inlay",
+    "Octagon \u2022 passenger field | Landing \u2022 ice",
+    "Octagon \u2022 passenger field | Saffron lining",
+    "Octagon \u2022 passenger field | Slate"
+  ],
+  "unchanged_baseline_meshes": 4729,
+  "Drays": {
+    "civic": 20,
+    "service": 13,
+    "royal": 7
+  },
+  "Dray_src_sha256": "48e9a578cb08b480fd28ec4256d36f550325ebe2014ab8997b43a7e9c678489d",
+  "flight": {
+    "paths": 6,
+    "frames": 5760,
+    "Dray_clearance_vertical_m": 19.88,
+    "port_vertical_margin_m_after_buffer": 260.83
+  },
+  "port": {
+    "bbox": [
+      4091.0,
+      -5512.0,
+      0.2,
+      6279.0,
+      -3265.0,
+      284.0
+    ],
+    "docks": [
+      [
+        5550.462720397033,
+        -3699.0,
+        147,
+        72
+      ],
+      [
+        5185.0,
+        -3488.0,
+        147,
+        72
+      ],
+      [
+        4819.537279602967,
+        -3699.0,
+        147,
+        72
+      ],
+      [
+        4819.537279602967,
+        -4121.0,
+        147,
+        72
+      ],
+      [
+        5185.0,
+        -4332.0,
+        147,
+        72
+      ],
+      [
+        5550.462720397033,
+        -4121.0,
+        147,
+        72
+      ],
+      [
+        4481,
+        -5060,
+        338,
+        104
+      ],
+      [
+        5889,
+        -5060,
+        338,
+        104
+      ]
+    ],
+    "preserved_egg": true,
+    "preserved_center_Guild_pad": true,
+    "carrier_frame_5600": [
+      5022.35,
+      -5305.69,
+      1.74,
+      5353.86,
+      -4802.15,
+      128.74
+    ]
+  }
+}

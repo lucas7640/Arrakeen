@@ -1,0 +1,33 @@
+{
+  "source": "Arrakis_1_28_1_West_Market.blend",
+  "sha": "3f5c0542dc7162b431367d99e49aada74c98b9af6bf8e17e237e32624e501f6b",
+  "slabs": 41,
+  "retired": 43,
+  "paths": 9642,
+  "nodes": 6550,
+  "components": 1,
+  "destinations": 405,
+  "km": {
+    "main": 269.641,
+    "industrial": 26.311,
+    "trail": 1120.296
+  },
+  "dangling": [],
+  "bad_sites": [],
+  "disconnected": [],
+  "duplicate_or_unregistered_intersection": false,
+  "errors": 0,
+  "surface_components": 1,
+  "overlap_m2": 0.0,
+  "camera": "01 \u2022 Out of the storm",
+  "timeline_markers": 38,
+  "flight_actions_sha256": "f0886962deaf1a3df45ba2cf83f19e4c4ca00666ffe9d21860511cbac80982b6",
+  "frames": 5760,
+  "surface_triangles": 594379,
+  "sample_count": 188998,
+  "misses": [],
+  "ramp": "West",
+  "trailers": 1402,
+  "sha256": "4802ab8316e8d20907d8a3a996630a567d97bef4e3d8fff857bce37c387bab22",
+  "file": "Arrakis_1_29_1_Crossroads.blend"
+}

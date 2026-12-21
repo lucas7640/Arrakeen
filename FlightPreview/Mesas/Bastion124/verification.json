@@ -1,0 +1,400 @@
+{
+  "version": "1.24.0",
+  "source": "Arrakis_1_23_2_Five_Districts.blend",
+  "source_sha256": "211d7466fccfe78233ef49f2cb1379ee1a11228d9c39660e2b7de704c5923d38",
+  "modified": [
+    "South | west curtain | Warm adobe",
+    "South | west curtain | Dust limestone",
+    "South | west curtain | Palm lattice",
+    "South | west curtain | Chalk coping",
+    "South | west curtain | Pale dune plaster",
+    "South | east curtain | Warm adobe",
+    "South | east curtain | Dust limestone",
+    "South | east curtain | Palm lattice",
+    "South | east curtain | Chalk coping",
+    "South | east curtain | Pale dune plaster",
+    "West | curtain | Warm adobe",
+    "West | curtain | Dust limestone",
+    "West | curtain | Palm lattice",
+    "West | curtain | Chalk coping",
+    "West | curtain | Pale dune plaster",
+    "East | curtain | Warm adobe",
+    "East | curtain | Dust limestone",
+    "East | curtain | Palm lattice",
+    "East | curtain | Chalk coping",
+    "East | curtain | Pale dune plaster",
+    "Wall terrace -2270 | House \u2022 Sandstone",
+    "Wall terrace -2270 | House \u2022 Burnt umber",
+    "Wall terrace -2270 | House \u2022 Warm limestone",
+    "Wall 01 \u2022 Rail",
+    "Wall 02 \u2022 Pod",
+    "Wall 03 \u2022 Pod",
+    "Wall terrace 3600 | House \u2022 Sandstone",
+    "Wall terrace 3600 | House \u2022 Burnt umber",
+    "Wall terrace 3600 | House \u2022 Warm limestone",
+    "Wall 04 \u2022 Rail",
+    "Wall 05 \u2022 Pod",
+    "Wall 06 \u2022 Pod",
+    "Wall terrace -2810 | House \u2022 Sandstone",
+    "Wall terrace -2810 | House \u2022 Burnt umber",
+    "Wall terrace -2810 | House \u2022 Warm limestone",
+    "Wall 07 \u2022 Rail",
+    "Wall 08 \u2022 Pod",
+    "Wall 09 \u2022 Pod",
+    "Wall terrace 1840 | House \u2022 Sandstone",
+    "Wall terrace 1840 | House \u2022 Burnt umber",
+    "Wall terrace 1840 | House \u2022 Warm limestone",
+    "Wall 10 \u2022 Rail",
+    "Wall 11 \u2022 Pod",
+    "Wall 12 \u2022 Pod",
+    "North Fort \u2022 Flight terrace | Gold inlay",
+    "North Fort \u2022 Flight terrace | Niche lamp",
+    "North Fort \u2022 Flight terrace | 03 Atreides racing green",
+    "North Fort \u2022 Flight terrace | Dust limestone",
+    "North Fort \u2022 Flight terrace | Door shadow",
+    "North Fort \u2022 Flight terrace | Pale dune plaster",
+    "North Fort \u2022 Flight terrace | Landing \u2022 orange"
+  ],
+  "parked_dimensions": [
+    21.00537872314453,
+    17.9384765625,
+    4.047497749328613
+  ],
+  "bays": [
+    {
+      "bay": 1,
+      "wing": "West",
+      "center": [
+        -489,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 2,
+      "wing": "West",
+      "center": [
+        -462,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 3,
+      "wing": "West",
+      "center": [
+        -435,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 4,
+      "wing": "West",
+      "center": [
+        -408,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 5,
+      "wing": "West",
+      "center": [
+        -381,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 6,
+      "wing": "West",
+      "center": [
+        -354,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 7,
+      "wing": "West",
+      "center": [
+        -327,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 8,
+      "wing": "West",
+      "center": [
+        -300,
+        7796,
+        44.86
+      ],
+      "vacant": true
+    },
+    {
+      "bay": 9,
+      "wing": "West",
+      "center": [
+        -273,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 10,
+      "wing": "West",
+      "center": [
+        -246,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 11,
+      "wing": "West",
+      "center": [
+        -219,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 12,
+      "wing": "West",
+      "center": [
+        -192,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 13,
+      "wing": "West",
+      "center": [
+        -165,
+        7796,
+        44.86
+      ],
+      "vacant": true
+    },
+    {
+      "bay": 14,
+      "wing": "West",
+      "center": [
+        -138,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 15,
+      "wing": "West",
+      "center": [
+        -111,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 16,
+      "wing": "East",
+      "center": [
+        111,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 17,
+      "wing": "East",
+      "center": [
+        138,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 18,
+      "wing": "East",
+      "center": [
+        165,
+        7796,
+        44.86
+      ],
+      "vacant": true
+    },
+    {
+      "bay": 19,
+      "wing": "East",
+      "center": [
+        192,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 20,
+      "wing": "East",
+      "center": [
+        219,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 21,
+      "wing": "East",
+      "center": [
+        246,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 22,
+      "wing": "East",
+      "center": [
+        273,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 23,
+      "wing": "East",
+      "center": [
+        300,
+        7796,
+        44.86
+      ],
+      "vacant": true
+    },
+    {
+      "bay": 24,
+      "wing": "East",
+      "center": [
+        327,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 25,
+      "wing": "East",
+      "center": [
+        354,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 26,
+      "wing": "East",
+      "center": [
+        381,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 27,
+      "wing": "East",
+      "center": [
+        408,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 28,
+      "wing": "East",
+      "center": [
+        435,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 29,
+      "wing": "East",
+      "center": [
+        462,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    },
+    {
+      "bay": 30,
+      "wing": "East",
+      "center": [
+        489,
+        7796,
+        44.86
+      ],
+      "vacant": false
+    }
+  ],
+  "carriers": 6,
+  "open_ramps": 2,
+  "wall_rise_metres": 32,
+  "wall_cornices": [
+    142,
+    160
+  ],
+  "gate_tops": [
+    218,
+    194
+  ],
+  "descent_check_frames": 5760,
+  "new_architecture_clearance": {
+    "frames": 5760,
+    "paths": 6,
+    "buffer_half_extents_m": [
+      14.6,
+      14.6,
+      6.5
+    ],
+    "flagged": 0
+  },
+  "checked_bays": 30,
+  "gate_center_height_margin": [
+    56.0,
+    511.78
+  ],
+  "parked": 26,
+  "original_unchanged_meshes": 4142,
+  "markers": 38,
+  "actions": 107,
+  "animation_sha256": "f0886962deaf1a3df45ba2cf83f19e4c4ca00666ffe9d21860511cbac80982b6",
+  "checkpoint": "Arrakis_1_24_0_Bastion.blend",
+  "bytes": 121809984,
+  "sha256": "c4852fe697595c8380b2c3e8387e9e52946ed71d1bbccb0aa602f7bd4c38d3ea"
+}
