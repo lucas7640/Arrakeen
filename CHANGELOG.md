@@ -2,6 +2,12 @@
 
 This repository tracks project decisions and checkpoints. Scene files, rendered clips and reference art are not yet stored here.
 
+## 2026-12-20 · Production package
+
+Added the production package so any model can pick up the project cold: MASTER_BRIEF, CURRENT_STATUS, USER_PREFERENCES, CREATIVE_DIRECTION, TECHNICAL_SPECIFICATIONS and PRODUCTION_ROADMAP, plus Blender, Scripts, Materials, Geometry, Reviews, Reference_Index, Flight, Render_Tests and Documentation folders with READMEs. CURRENT_STATUS comes from a read-only inventory of the local project folder; the latest local checkpoint is 1.15.0 Watch Galleries. No approved checkpoint is recorded yet.
+
+New rule from Lucas: content first. Structures, layouts, textures and colors are locked on still reviews before any video is rendered.
+
 ## 2026-12-20 — Sunset foundation checkpoint
 
 Codex's local verification report identifies Arrakis_Sunset.blend as the main expanded scene and Arrakis_Population_test.blend as a separate proxy study. Earlier review and backup files are preserved. These assets have not been uploaded to this repository.
