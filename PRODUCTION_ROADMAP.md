@@ -2,7 +2,13 @@
 
 Percentages are Lucas's estimate of overall completion. The project is at roughly 40% (December 2026).
 
-The order is strict: **content first, stills only, video last.** Each phase ends at a gate that Lucas approves from a still review before the next phase starts.
+The order is **content first, video last.** Each phase ends at a gate that Lucas approves before the next phase starts.
+
+Update 2026-12-22: rendering is allowed when it is needed, but keep it cheap (few, low-resolution stills; 4K only for final approval). Use the PREVIEW, REVIEW and FINAL presets from `FlightPreview/Mesas/Focus1613`. The full FINAL render of the flight needs Lucas's go-ahead.
+
+## City checkpoint chain (December 2026)
+
+1.6.10i Vesper, 1.6.11a Caravan, 1.6.11b Tides, 1.6.11c Bazaar, 1.6.11d Works, 1.6.11e Port, 1.6.11f Continuity, 1.6.11g Models, 1.6.12 Finish and 1.6.13 Focus are built. Next: merge the approved models (cast, ornithopter interior, palace materials, wall panels) into one city copy, then 1.7 full production and rendering. Each checkpoint needs Lucas's go-ahead. See [CURRENT_STATUS.md](CURRENT_STATUS.md).
 
 ## Phase 1: Lock the architecture and world layout (40% to 50%)
 

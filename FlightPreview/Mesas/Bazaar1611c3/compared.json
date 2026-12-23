@@ -1,0 +1,89 @@
+{
+ "meshes": {
+  "count": 6736,
+  "removed": [],
+  "added": [
+   "Bazaar | Stallholder roster"
+  ],
+  "changed": []
+ },
+ "shape": {
+  "count": 0,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "objects": {
+  "count": 9383,
+  "removed": [],
+  "added": [
+   "Bazaar | Stallholders"
+  ],
+  "changed": []
+ },
+ "materials": {
+  "count": 575,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "groups": {
+  "count": 108,
+  "removed": [],
+  "added": [
+   "Bazaar | Trading gestures"
+  ],
+  "changed": []
+ },
+ "lights": {
+  "count": 76,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "cameras": {
+  "count": 44,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "worlds": {
+  "count": 1,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "collections": {
+  "count": 386,
+  "removed": [],
+  "added": [
+   "172c | Bazaar • stallholders"
+  ],
+  "changed": []
+ },
+ "render": true,
+ "images": {
+  "count": 13,
+  "removed": [],
+  "added": [],
+  "changed": [
+   "Zenith • palace quarter.001",
+   "eyelashes01.png",
+   "eyelashes01.png.001",
+   "teeth.png.001",
+   "teeth.png.002",
+   "teeth.png.003",
+   "young_lightskinned_female_diffuse.png",
+   "young_lightskinned_female_diffuse.png.001",
+   "young_lightskinned_male_diffuse.png",
+   "young_lightskinned_male_diffuse_Bronze.png"
+  ]
+ },
+ "actions": {
+  "count": 229,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "time": true
+}

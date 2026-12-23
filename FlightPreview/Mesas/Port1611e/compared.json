@@ -1,0 +1,145 @@
+{
+ "meshes": {
+  "count": 6747,
+  "removed": [],
+  "added": [
+   "Fort | Garrison column",
+   "Fort | Patrols",
+   "Fort | Rook columns",
+   "Fort | Scanner array",
+   "Fort | Scanner arrays",
+   "Fort | Scanner mast",
+   "Fort | Scanner masts",
+   "Fort | Squad",
+   "Port | Container road",
+   "Port | Crane frame",
+   "Port | Loading arm",
+   "Port | Loading arm mast",
+   "Port | Loading arm masts",
+   "Port | Loading arms",
+   "Port | Ship loading",
+   "Port | Sled • blue",
+   "Port | Stack cranes",
+   "Port | Stack hoists",
+   "Port | West apron"
+  ],
+  "changed": []
+ },
+ "shape": {
+  "count": 0,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "objects": {
+  "count": 9395,
+  "removed": [],
+  "added": [
+   "Fort | Garrison column",
+   "Fort | Patrols",
+   "Fort | Rook",
+   "Fort | Rook columns",
+   "Fort | Route garrison road",
+   "Fort | Route parade road",
+   "Fort | Route patrol",
+   "Fort | Scanner array",
+   "Fort | Scanner arrays",
+   "Fort | Scanner mast",
+   "Fort | Scanner masts",
+   "Fort | Squad",
+   "Port | Container road",
+   "Port | Crane frame",
+   "Port | Loading arm",
+   "Port | Loading arm mast",
+   "Port | Loading arm masts",
+   "Port | Loading arms",
+   "Port | Route berth I",
+   "Port | Route ship deck",
+   "Port | Route west apron",
+   "Port | Ship loading",
+   "Port | Sled • blue",
+   "Port | Stack cranes",
+   "Port | Stack hoists",
+   "Port | West apron"
+  ],
+  "changed": []
+ },
+ "materials": {
+  "count": 575,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "groups": {
+  "count": 113,
+  "removed": [],
+  "added": [
+   "Fort | Garrison column",
+   "Fort | Patrols",
+   "Fort | Rook columns",
+   "Fort | Scanner arrays",
+   "Fort | Scanner masts",
+   "Fort | Squad",
+   "Port | Container road",
+   "Port | Loading arm masts",
+   "Port | Loading arms",
+   "Port | Ship loading",
+   "Port | Stack cranes",
+   "Port | Stack hoists",
+   "Port | West apron"
+  ],
+  "changed": []
+ },
+ "lights": {
+  "count": 76,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "cameras": {
+  "count": 44,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "worlds": {
+  "count": 1,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "collections": {
+  "count": 388,
+  "removed": [],
+  "added": [
+   "174a | Port • freight and loading",
+   "174b | North Fort • movement"
+  ],
+  "changed": []
+ },
+ "render": true,
+ "images": {
+  "count": 13,
+  "removed": [],
+  "added": [],
+  "changed": [
+   "Zenith • palace quarter.001",
+   "eyelashes01.png",
+   "eyelashes01.png.001",
+   "teeth.png.001",
+   "teeth.png.002",
+   "teeth.png.003",
+   "young_lightskinned_female_diffuse.png",
+   "young_lightskinned_female_diffuse.png.001",
+   "young_lightskinned_male_diffuse.png",
+   "young_lightskinned_male_diffuse_Bronze.png"
+  ]
+ },
+ "actions": {
+  "count": 229,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "time": true
+}

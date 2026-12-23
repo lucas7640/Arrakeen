@@ -2,6 +2,12 @@
 
 This repository tracks project decisions and checkpoints. Scene files, rendered clips and reference art are not yet stored here.
 
+## 2026-12-22 · City 1.6.11c to 1.6.13, approved models and render optimizer
+
+Added the builders, checks and notes for 1.6.11c Bazaar, 1.6.11d Works, 1.6.11e Port, 1.6.11f Continuity, 1.6.11g Models, 1.6.12 Finish and 1.6.13 Focus (render optimizer, about 44 hours for the FINAL flight instead of about 235), plus the cast, palace stone, landing deck and fleet builders. Added PALACE_MATERIALS.md with the 25 approved materials and their swatches, the two handoff files, the review page template, approved stills, and the old 1.15 stills for the progress video. Updated status, roadmap and preferences.
+
+Not included: .blend files (size), the palace falcon (being reworked), and the in-progress thumb and forearm-grip passes.
+
 ## 2026-12-20 · Production package
 
 Added the production package so any model can pick up the project cold: MASTER_BRIEF, CURRENT_STATUS, USER_PREFERENCES, CREATIVE_DIRECTION, TECHNICAL_SPECIFICATIONS and PRODUCTION_ROADMAP, plus Blender, Scripts, Materials, Geometry, Reviews, Reference_Index, Flight, Render_Tests and Documentation folders with READMEs. CURRENT_STATUS comes from a read-only inventory of the local project folder; the latest local checkpoint is 1.15.0 Watch Galleries. No approved checkpoint is recorded yet.

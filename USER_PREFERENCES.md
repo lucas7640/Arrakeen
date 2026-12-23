@@ -13,6 +13,10 @@
 - Lucas's hand drawings outrank all other references. The newest drawing wins where drawings disagree.
 - Dot's reference brief and concept board are design inspiration, not scene geometry.
 
+- Review pages and posts show only new or changed pictures. Never show again what Lucas already reviewed. Use `Reviews/REVIEW_PAGE_TEMPLATE.html` (pins, ratings, one send button).
+- Ask before changing an approved major design or the flight path.
+- Keep usage low: one or two threads at a time, low-resolution test renders, few pictures per check.
+
 ## Writing
 
 - Never use the em dash character in anything written for Lucas.
@@ -25,4 +29,8 @@
 - Clay and sand, with Aztec and Inca inspiration interpreted as a futuristic Dune setting.
 - Traditional desert wind-ventilation towers (barjeels), integrated into roofs or walls, keeping lanes clear.
 - Keep the ridges he liked. Fit walls between them.
+- Characters must not look like clay dolls; the target is a high-end game trailer look. Paul flies with bare wrapped hands, not gloves. Paul's face looks about 35, imperial, short haircut.
+- Fremen blue eyes are a light blue. Stillsuit catch tubes sit under the septum, never on top of the nose. Stilgar is 50 to 55 with a long beard with grey in it.
+- No wind effects on the market or any ground-level things.
+- The palace guard's blade is made from a worm tooth.
 - Preferred concept directions: Split Octagon port, Branching Fan, Alia's Notched Needle, Courtyard Mesa, Terraced Fingers and Split-Court Arcade apartments, Shaded Procession, Terrace Market, Diagonal Gate palace.

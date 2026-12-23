@@ -1,0 +1,92 @@
+{
+ "meshes": {
+  "count": 6766,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "shape": {
+  "count": 0,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "objects": {
+  "count": 9421,
+  "removed": [],
+  "added": [],
+  "changed": [
+   [
+    "Vesper | hair",
+    [
+     "matrix",
+     "vis",
+     "act"
+    ]
+   ]
+  ]
+ },
+ "materials": {
+  "count": 575,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "groups": {
+  "count": 126,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "lights": {
+  "count": 76,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "cameras": {
+  "count": 44,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "worlds": {
+  "count": 1,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "collections": {
+  "count": 390,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "render": true,
+ "images": {
+  "count": 13,
+  "removed": [],
+  "added": [],
+  "changed": [
+   "Zenith • palace quarter.001",
+   "eyelashes01.png",
+   "eyelashes01.png.001",
+   "teeth.png.001",
+   "teeth.png.002",
+   "teeth.png.003",
+   "young_lightskinned_female_diffuse.png",
+   "young_lightskinned_female_diffuse.png.001",
+   "young_lightskinned_male_diffuse.png",
+   "young_lightskinned_male_diffuse_Bronze.png"
+  ]
+ },
+ "actions": {
+  "count": 229,
+  "removed": [],
+  "added": [
+   "Continuity 1.6.11f | hair off while out of sight"
+  ],
+  "changed": []
+ },
+ "time": true
+}

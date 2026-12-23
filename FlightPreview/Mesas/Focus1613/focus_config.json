@@ -1,0 +1,137 @@
+{
+ "resolution": [
+  1920,
+  1080
+ ],
+ "levels_px_at_1080": [
+  270,
+  55,
+  10
+ ],
+ "survey": {
+  "step": 12,
+  "frame_margin": 0.15,
+  "near_limit_units": 0.05,
+  "list": 45
+ },
+ "protected": [
+  "Alia",
+  "Vesper",
+  "eremony",
+  "Paul",
+  "Hayt",
+  "Ornithopter 2\\.3"
+ ],
+ "protected_collections": [
+  "[Cc]ockpit",
+  "Helm",
+  "Pilot",
+  "Paul",
+  "Hayt",
+  "Alia"
+ ],
+ "detail": {
+  "triangles_per_square_pixel": 3.0,
+  "floor": 300,
+  "least": 2000,
+  "share_least": 200,
+  "worth_it": 0.8
+ },
+ "steps": {
+  "store_hair": true,
+  "hidden_waste": true,
+  "detail": false
+ },
+ "motion_steps": 3,
+ "clear_view": [
+  {
+   "frames": [
+    4226,
+    4416
+   ],
+   "objects": [
+    "Paul cut cloak",
+    "Paul at the controls | coat",
+    "Paul at the controls | neck wrapping",
+    "Paul at the controls | hooded mantle",
+    "Paul at the controls | hood edge",
+    "Shoulder belt left"
+   ]
+  }
+ ],
+ "one_object": {
+  "leave": [
+   "Paul cut cloak",
+   "Paul at the controls | coat",
+   "Paul at the controls | neck wrapping",
+   "Paul at the controls | hooded mantle",
+   "Paul at the controls | hood edge",
+   "Shoulder belt left"
+  ],
+  "frame": 3205,
+  "anchors": [
+   "Ornithopter 2.3 | Canopy glass"
+  ]
+ },
+ "hair_store": {
+  "modifier": "Groom",
+  "wind_modifiers": [
+   "Free ends"
+  ],
+  "objects": [
+   "^Hayt \\| hair",
+   "^Vesper \\| hair"
+  ],
+  "still_mm": 0.5,
+  "frames": {
+   "^Hayt": {
+    "base": 6500,
+    "first": 6340,
+    "last": 6680,
+    "step": 20
+   },
+   "^Vesper": {
+    "base": 4318,
+    "first": 4240,
+    "last": 4400,
+    "step": 80
+   }
+  }
+ },
+ "special": [
+  {
+   "note": "landing and walk: little light on shiny floors, twice the grain of the rest of the flight",
+   "frames": [
+    5650,
+    6140
+   ],
+   "times": 2
+  }
+ ],
+ "presets": {
+  "PREVIEW": {
+   "note": "motion and layout: half size, coarse light",
+   "r.resolution_percentage": 50,
+   "c.samples": 12,
+   "c.volume_biased": true,
+   "c.denoiser": "OPENIMAGEDENOISE",
+   "c.denoising_use_gpu": true
+  },
+  "REVIEW": {
+   "note": "lighting and materials: full size, half the final samples",
+   "r.resolution_percentage": 100,
+   "c.samples": 32,
+   "c.volume_biased": true,
+   "c.denoiser": "OPENIMAGEDENOISE",
+   "c.denoising_use_gpu": true
+  },
+  "FINAL": {
+   "note": "the film",
+   "r.resolution_percentage": 100,
+   "c.samples": 64,
+   "c.volume_biased": true,
+   "c.denoiser": "OPENIMAGEDENOISE",
+   "c.denoising_use_gpu": true
+  }
+ }
+}

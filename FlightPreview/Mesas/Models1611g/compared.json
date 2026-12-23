@@ -1,0 +1,4844 @@
+{
+ "meshes": {
+  "count": 6766,
+  "removed": [],
+  "added": [
+   "163 light | Canopy pilgrim",
+   "163 light | Dusk elder",
+   "163 light | Fremen elder",
+   "163 light | Fremen scout",
+   "163 light | Fremen woman",
+   "163 light | Hayt",
+   "163 light | Hoop cloak",
+   "163 light | Palace guard",
+   "163 light | Salt elder",
+   "163 light | Sand sweeper",
+   "163 light | Silent pilgrim",
+   "163 light | Stilgar",
+   "163 light | Sun walker",
+   "163 light | Water keeper",
+   "163 light | Water-world pilgrim",
+   "Arm rest brackets",
+   "Arm rests",
+   "Belt buckle on Paul",
+   "Belt fittings on Paul",
+   "Cable clips left",
+   "Cable clips right",
+   "Cables left",
+   "Cables right",
+   "Column",
+   "Column fittings",
+   "Dial rims",
+   "Floor curb seals.001",
+   "Floor curbs.001",
+   "Floor hatch",
+   "Floor lamps",
+   "Floor plates.001",
+   "Floor sand.001",
+   "Floor screws.001",
+   "Foot rest",
+   "Front beam vents",
+   "Front beam.001",
+   "Glare shield roll",
+   "Grab handle",
+   "Harness fittings",
+   "Hayt distant hair",
+   "Hayt | Guild clasp.001",
+   "Hayt | scalp",
+   "Head pad",
+   "Head pad piping",
+   "Head pad stitching",
+   "Heel plate left",
+   "Heel plate right",
+   "Instrument glass",
+   "Lap belt left",
+   "Lap belt right",
+   "Lever plate",
+   "Levers",
+   "Light and air box",
+   "Light and air levers",
+   "Loose belt buckle",
+   "Loose belt fittings",
+   "Loose grains.001",
+   "Loose lap belt -1",
+   "Loose lap belt 1",
+   "Loose shoulder belt -1",
+   "Loose shoulder belt 1",
+   "Lower deck | banner left ",
+   "Lower deck | banner right ",
+   "Lower deck | blown sand",
+   "Lower deck | columned walk",
+   "Lower deck | corner towers",
+   "Lower deck | drains and joints",
+   "Lower deck | edge, cornice and low wall",
+   "Lower deck | landing pads",
+   "Lower deck | landing rings of worn steel",
+   "Lower deck | low wall lamps",
+   "Lower deck | pad lamps",
+   "Lower deck | palace wall",
+   "Lower deck | path between the ships",
+   "Lower deck | path lamps",
+   "Lower deck | paving",
+   "Lower deck | piers and brackets below",
+   "Lower deck | portal and doors",
+   "Lower deck | tower bronze and doors",
+   "Lower deck | wall bronze and lamps",
+   "Lower deck | water and fuel posts",
+   "Pack straps",
+   "Panel cables",
+   "Panel cheeks",
+   "Paul at the controls | scalp",
+   "Pedal arm left",
+   "Pedal arm right",
+   "Pedal left",
+   "Pedal right",
+   "Pocket left",
+   "Pocket right",
+   "Pocket strap left",
+   "Pocket strap right",
+   "Roof beam",
+   "Roof cables",
+   "Roof fittings",
+   "Roof handle",
+   "Royal • flight balcony | 03 Atreides racing green.001",
+   "Royal • flight balcony | Basalt.001",
+   "Royal • flight balcony | Chalk coping.001",
+   "Royal • flight balcony | Door shadow.001",
+   "Royal • flight balcony | Dust limestone.001",
+   "Royal • flight balcony | Gold inlay.001",
+   "Royal • flight balcony | Niche lamp.001",
+   "Royal • flight balcony | Palm lattice.001",
+   "Seat back piping",
+   "Seat back stitching",
+   "Seat back.001",
+   "Seat bolsters",
+   "Seat carriage",
+   "Seat cushion",
+   "Seat cushion piping",
+   "Seat cushion stitching",
+   "Seat damper",
+   "Seat rim",
+   "Seat shell",
+   "Seat side plate left.001",
+   "Seat side plate right.001",
+   "Shoulder belt left",
+   "Shoulder belt right",
+   "Sill roll left",
+   "Sill roll right",
+   "Sill straps left",
+   "Sill straps right",
+   "Spine frames",
+   "Spine lid",
+   "Spine lid stitching",
+   "Spine vents",
+   "Spine.006",
+   "Survival pack",
+   "Upper deck | banner left ",
+   "Upper deck | banner right ",
+   "Upper deck | beam, columns and footing",
+   "Upper deck | blown sand",
+   "Upper deck | drains and joints",
+   "Upper deck | edge, cornice and low wall",
+   "Upper deck | gallery bronze and doors",
+   "Upper deck | gallery columns and roof",
+   "Upper deck | gallery wall",
+   "Upper deck | landing rings of worn steel",
+   "Upper deck | low wall lamps",
+   "Upper deck | pad lamps",
+   "Upper deck | path to the door",
+   "Upper deck | paving",
+   "Wall lining left 0",
+   "Wall lining left 1",
+   "Wall lining left 2",
+   "Wall lining left 3",
+   "Wall lining left 4",
+   "Wall lining right 0",
+   "Wall lining right 1",
+   "Wall lining right 2",
+   "Wall lining right 3",
+   "Wall lining right 4",
+   "Wall ribs left",
+   "Wall ribs right",
+   "Water coupling",
+   "base.003",
+   "base.013",
+   "base.014",
+   "base.015",
+   "base.016",
+   "base.017",
+   "belt",
+   "boot -1.002",
+   "boot -1.003",
+   "boot 1.002",
+   "boot 1.003",
+   "boot band -1",
+   "boot band 1",
+   "boot band ring -1 0",
+   "boot band ring -1 1",
+   "boot band ring 1 0",
+   "boot band ring 1 1",
+   "boot buckle -1",
+   "boot buckle 1",
+   "boot buckle pin -1",
+   "boot buckle pin 1",
+   "boot sole -1",
+   "boot sole -1.001",
+   "boot sole 1",
+   "boot sole 1.001",
+   "boot strap -1",
+   "boot strap 1",
+   "boot trim -1",
+   "boot trim 1",
+   "chest disc -1",
+   "chest disc 1",
+   "coat hem edge",
+   "coat piping",
+   "coat skirt.002",
+   "coat.001",
+   "coat.002",
+   "coat.003",
+   "collar edge",
+   "collar seam cord",
+   "cuff -1",
+   "cuff 1",
+   "cuff buckle -1",
+   "cuff buckle 1",
+   "cuff buckle pin -1",
+   "cuff buckle pin 1",
+   "cuff ring -1 0",
+   "cuff ring -1 1",
+   "cuff ring -1 2",
+   "cuff ring 1 0",
+   "cuff ring 1 1",
+   "cuff ring 1 2",
+   "cuff strap -1",
+   "cuff strap 1",
+   "forearm wrapping -1.001",
+   "forearm wrapping -1.002",
+   "forearm wrapping 1.002",
+   "high-poly.004",
+   "high-poly.005",
+   "hood edge",
+   "hooded mantle.001",
+   "hooded mantle.002",
+   "inner collar.001",
+   "knee guard -1",
+   "knee guard 1",
+   "neck wrapping.001",
+   "palm -1.001",
+   "palm -1.002",
+   "palm 1.001",
+   "part.006",
+   "part.007",
+   "part.008",
+   "part.009",
+   "part.010",
+   "part.011",
+   "part.012",
+   "part.013",
+   "part.014",
+   "part.015",
+   "part.117",
+   "part.118",
+   "part.119",
+   "part.123",
+   "part.126",
+   "part.127",
+   "part.128",
+   "part.129",
+   "part.133",
+   "part.136",
+   "part.179",
+   "part.180",
+   "part.181",
+   "part.185",
+   "part.188",
+   "part.189",
+   "part.190",
+   "part.191",
+   "part.195",
+   "part.198",
+   "part.211",
+   "part.220",
+   "part.221",
+   "part.226",
+   "part.230",
+   "part.236",
+   "part.246",
+   "part.251",
+   "part.255",
+   "part.280",
+   "part.286",
+   "part.290",
+   "part.292",
+   "part.294",
+   "part.296",
+   "part.306",
+   "part.315",
+   "part.317",
+   "part.319",
+   "robe skirt.002",
+   "sash",
+   "sash edge 0",
+   "sash edge 1",
+   "sash.001",
+   "shin wrapping -1.002",
+   "shin wrapping 1.002",
+   "shoulder board -1.002",
+   "shoulder board 1.002",
+   "shoulder board edge -1",
+   "shoulder board edge 1",
+   "sleeve hem -1",
+   "sleeve hem -1.001",
+   "sleeve hem 1",
+   "standing collar.001",
+   "teeth_base.004",
+   "teeth_base.005",
+   "thigh buckle -1",
+   "thigh buckle 1",
+   "thigh buckle pin -1",
+   "thigh buckle pin 1",
+   "thigh hose -1",
+   "thigh hose 1",
+   "thigh shell -1",
+   "thigh shell 1",
+   "trousers.001",
+   "trousers.002",
+   "yoke edge",
+   "yoke.002"
+  ],
+  "changed": []
+ },
+ "shape": {
+  "count": 0,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "objects": {
+  "count": 9421,
+  "removed": [],
+  "added": [
+   "1.6.11g trimmed | Royal • flight balcony | 03 Atreides racing green",
+   "1.6.11g trimmed | Royal • flight balcony | Basalt",
+   "1.6.11g trimmed | Royal • flight balcony | Chalk coping",
+   "1.6.11g trimmed | Royal • flight balcony | Door shadow",
+   "1.6.11g trimmed | Royal • flight balcony | Dust limestone",
+   "1.6.11g trimmed | Royal • flight balcony | Gold inlay",
+   "1.6.11g trimmed | Royal • flight balcony | Landing • ice",
+   "1.6.11g trimmed | Royal • flight balcony | Niche lamp",
+   "1.6.11g trimmed | Royal • flight balcony | Palm lattice",
+   "1.6.11g trimmed | Royal • flight balcony | Slate",
+   "1.6.11g | Hayt, distant",
+   "1.6.11g | Hayt, distant hair",
+   "163 light | Canopy pilgrim",
+   "163 light | Dusk elder",
+   "163 light | Fremen elder",
+   "163 light | Fremen scout",
+   "163 light | Fremen woman",
+   "163 light | Hoop cloak",
+   "163 light | Palace guard",
+   "163 light | Salt elder",
+   "163 light | Sand sweeper",
+   "163 light | Silent pilgrim",
+   "163 light | Stilgar",
+   "163 light | Sun walker",
+   "163 light | Water keeper",
+   "163 light | Water-world pilgrim",
+   "2.4 cabin fill",
+   "2.4 far footwell lamp",
+   "2.4 footwell lamp",
+   "2.4 pedal lamp -1",
+   "2.4 pedal lamp 1",
+   "2.4 reading lamp left",
+   "2.4 reading lamp right",
+   "2.4 roof bounce",
+   "2.4 roof bounce.001",
+   "2.4 wall lamp",
+   "Arm rest brackets",
+   "Arm rest brackets (row 2 left)",
+   "Arm rest brackets (row 2 right)",
+   "Arm rest brackets (second pilot)",
+   "Arm rests",
+   "Arm rests (row 2 left)",
+   "Arm rests (row 2 right)",
+   "Arm rests (second pilot)",
+   "Belt buckle on Paul",
+   "Belt fittings on Paul",
+   "Cable clips left",
+   "Cable clips right",
+   "Cables left",
+   "Cables right",
+   "Cockpit 2.4 | frame",
+   "Cockpit 2.4 | hands on the yoke",
+   "Cockpit 2.4 | seat that swivels",
+   "Column",
+   "Column fittings",
+   "Dial rims",
+   "Floor curb seals",
+   "Floor curbs",
+   "Floor hatch",
+   "Floor lamps",
+   "Floor plates",
+   "Floor sand",
+   "Floor screws",
+   "Foot rest",
+   "Front beam",
+   "Front beam vents",
+   "Gear 2.5 | Bay lining aft port",
+   "Gear 2.5 | Bay lining aft starboard",
+   "Gear 2.5 | Bay lining fore port",
+   "Gear 2.5 | Bay lining fore starboard",
+   "Gear 2.5 | Cover aft hip front hinge port",
+   "Gear 2.5 | Cover aft hip front hinge starboard",
+   "Gear 2.5 | Cover aft hip front port",
+   "Gear 2.5 | Cover aft hip front starboard",
+   "Gear 2.5 | Cover aft hip rear hinge port",
+   "Gear 2.5 | Cover aft hip rear hinge starboard",
+   "Gear 2.5 | Cover aft hip rear port",
+   "Gear 2.5 | Cover aft hip rear starboard",
+   "Gear 2.5 | Cover aft long hinge port",
+   "Gear 2.5 | Cover aft long hinge starboard",
+   "Gear 2.5 | Cover aft long port",
+   "Gear 2.5 | Cover aft long starboard",
+   "Gear 2.5 | Cover fore hip front hinge port",
+   "Gear 2.5 | Cover fore hip front hinge starboard",
+   "Gear 2.5 | Cover fore hip front port",
+   "Gear 2.5 | Cover fore hip front starboard",
+   "Gear 2.5 | Cover fore hip rear hinge port",
+   "Gear 2.5 | Cover fore hip rear hinge starboard",
+   "Gear 2.5 | Cover fore hip rear port",
+   "Gear 2.5 | Cover fore hip rear starboard",
+   "Gear 2.5 | Cover fore long hinge port",
+   "Gear 2.5 | Cover fore long hinge starboard",
+   "Gear 2.5 | Cover fore long port",
+   "Gear 2.5 | Cover fore long starboard",
+   "Gear 2.5 | End panel aft port",
+   "Gear 2.5 | End panel aft starboard",
+   "Gear 2.5 | End panel fore port",
+   "Gear 2.5 | End panel fore starboard",
+   "Gear 2.5 | Floor strip port",
+   "Gear 2.5 | Floor strip starboard",
+   "Gear 2.5 | Hip fitting aft port",
+   "Gear 2.5 | Hip fitting aft starboard",
+   "Gear 2.5 | Hip fitting fore port",
+   "Gear 2.5 | Hip fitting fore starboard",
+   "Gear 2.5 | Middle panel port",
+   "Gear 2.5 | Middle panel starboard",
+   "Gear 2.5 | aft ankle hinge port",
+   "Gear 2.5 | aft ankle hinge starboard",
+   "Gear 2.5 | aft arm port",
+   "Gear 2.5 | aft arm starboard",
+   "Gear 2.5 | aft damper body port",
+   "Gear 2.5 | aft damper body starboard",
+   "Gear 2.5 | aft damper end port",
+   "Gear 2.5 | aft damper end starboard",
+   "Gear 2.5 | aft damper rod port",
+   "Gear 2.5 | aft damper rod starboard",
+   "Gear 2.5 | aft damper top port",
+   "Gear 2.5 | aft damper top starboard",
+   "Gear 2.5 | aft foot port",
+   "Gear 2.5 | aft foot starboard",
+   "Gear 2.5 | aft hip hinge port",
+   "Gear 2.5 | aft hip hinge starboard",
+   "Gear 2.5 | aft knee hinge port",
+   "Gear 2.5 | aft knee hinge starboard",
+   "Gear 2.5 | aft shin port",
+   "Gear 2.5 | aft shin starboard",
+   "Gear 2.5 | fore ankle hinge port",
+   "Gear 2.5 | fore ankle hinge starboard",
+   "Gear 2.5 | fore arm port",
+   "Gear 2.5 | fore arm starboard",
+   "Gear 2.5 | fore damper body port",
+   "Gear 2.5 | fore damper body starboard",
+   "Gear 2.5 | fore damper end port",
+   "Gear 2.5 | fore damper end starboard",
+   "Gear 2.5 | fore damper rod port",
+   "Gear 2.5 | fore damper rod starboard",
+   "Gear 2.5 | fore damper top port",
+   "Gear 2.5 | fore damper top starboard",
+   "Gear 2.5 | fore foot port",
+   "Gear 2.5 | fore foot starboard",
+   "Gear 2.5 | fore hip hinge port",
+   "Gear 2.5 | fore hip hinge starboard",
+   "Gear 2.5 | fore knee hinge port",
+   "Gear 2.5 | fore knee hinge starboard",
+   "Gear 2.5 | fore shin port",
+   "Gear 2.5 | fore shin starboard",
+   "Glare shield roll",
+   "Grab handle",
+   "Harness fittings",
+   "Harness fittings (row 2 left)",
+   "Harness fittings (row 2 right)",
+   "Harness fittings (second pilot)",
+   "Hayt",
+   "Hayt 1.6.2 rig",
+   "Hayt ship | Gear 2.5 | Bay lining aft port",
+   "Hayt ship | Gear 2.5 | Bay lining aft starboard",
+   "Hayt ship | Gear 2.5 | Bay lining fore port",
+   "Hayt ship | Gear 2.5 | Bay lining fore starboard",
+   "Hayt ship | Gear 2.5 | Cover aft hip front hinge port",
+   "Hayt ship | Gear 2.5 | Cover aft hip front hinge starboard",
+   "Hayt ship | Gear 2.5 | Cover aft hip front port",
+   "Hayt ship | Gear 2.5 | Cover aft hip front starboard",
+   "Hayt ship | Gear 2.5 | Cover aft hip rear hinge port",
+   "Hayt ship | Gear 2.5 | Cover aft hip rear hinge starboard",
+   "Hayt ship | Gear 2.5 | Cover aft hip rear port",
+   "Hayt ship | Gear 2.5 | Cover aft hip rear starboard",
+   "Hayt ship | Gear 2.5 | Cover aft long hinge port",
+   "Hayt ship | Gear 2.5 | Cover aft long hinge starboard",
+   "Hayt ship | Gear 2.5 | Cover aft long port",
+   "Hayt ship | Gear 2.5 | Cover aft long starboard",
+   "Hayt ship | Gear 2.5 | Cover fore hip front hinge port",
+   "Hayt ship | Gear 2.5 | Cover fore hip front hinge starboard",
+   "Hayt ship | Gear 2.5 | Cover fore hip front port",
+   "Hayt ship | Gear 2.5 | Cover fore hip front starboard",
+   "Hayt ship | Gear 2.5 | Cover fore hip rear hinge port",
+   "Hayt ship | Gear 2.5 | Cover fore hip rear hinge starboard",
+   "Hayt ship | Gear 2.5 | Cover fore hip rear port",
+   "Hayt ship | Gear 2.5 | Cover fore hip rear starboard",
+   "Hayt ship | Gear 2.5 | Cover fore long hinge port",
+   "Hayt ship | Gear 2.5 | Cover fore long hinge starboard",
+   "Hayt ship | Gear 2.5 | Cover fore long port",
+   "Hayt ship | Gear 2.5 | Cover fore long starboard",
+   "Hayt ship | Gear 2.5 | End panel aft port",
+   "Hayt ship | Gear 2.5 | End panel aft starboard",
+   "Hayt ship | Gear 2.5 | End panel fore port",
+   "Hayt ship | Gear 2.5 | End panel fore starboard",
+   "Hayt ship | Gear 2.5 | Floor strip port",
+   "Hayt ship | Gear 2.5 | Floor strip starboard",
+   "Hayt ship | Gear 2.5 | Hip fitting aft port",
+   "Hayt ship | Gear 2.5 | Hip fitting aft starboard",
+   "Hayt ship | Gear 2.5 | Hip fitting fore port",
+   "Hayt ship | Gear 2.5 | Hip fitting fore starboard",
+   "Hayt ship | Gear 2.5 | Middle panel port",
+   "Hayt ship | Gear 2.5 | Middle panel starboard",
+   "Hayt ship | Gear 2.5 | aft ankle hinge port",
+   "Hayt ship | Gear 2.5 | aft ankle hinge starboard",
+   "Hayt ship | Gear 2.5 | aft arm port",
+   "Hayt ship | Gear 2.5 | aft arm starboard",
+   "Hayt ship | Gear 2.5 | aft damper body port",
+   "Hayt ship | Gear 2.5 | aft damper body starboard",
+   "Hayt ship | Gear 2.5 | aft damper end port",
+   "Hayt ship | Gear 2.5 | aft damper end starboard",
+   "Hayt ship | Gear 2.5 | aft damper rod port",
+   "Hayt ship | Gear 2.5 | aft damper rod starboard",
+   "Hayt ship | Gear 2.5 | aft damper top port",
+   "Hayt ship | Gear 2.5 | aft damper top starboard",
+   "Hayt ship | Gear 2.5 | aft foot port",
+   "Hayt ship | Gear 2.5 | aft foot starboard",
+   "Hayt ship | Gear 2.5 | aft hip hinge port",
+   "Hayt ship | Gear 2.5 | aft hip hinge starboard",
+   "Hayt ship | Gear 2.5 | aft knee hinge port",
+   "Hayt ship | Gear 2.5 | aft knee hinge starboard",
+   "Hayt ship | Gear 2.5 | aft shin port",
+   "Hayt ship | Gear 2.5 | aft shin starboard",
+   "Hayt ship | Gear 2.5 | fore ankle hinge port",
+   "Hayt ship | Gear 2.5 | fore ankle hinge starboard",
+   "Hayt ship | Gear 2.5 | fore arm port",
+   "Hayt ship | Gear 2.5 | fore arm starboard",
+   "Hayt ship | Gear 2.5 | fore damper body port",
+   "Hayt ship | Gear 2.5 | fore damper body starboard",
+   "Hayt ship | Gear 2.5 | fore damper end port",
+   "Hayt ship | Gear 2.5 | fore damper end starboard",
+   "Hayt ship | Gear 2.5 | fore damper rod port",
+   "Hayt ship | Gear 2.5 | fore damper rod starboard",
+   "Hayt ship | Gear 2.5 | fore damper top port",
+   "Hayt ship | Gear 2.5 | fore damper top starboard",
+   "Hayt ship | Gear 2.5 | fore foot port",
+   "Hayt ship | Gear 2.5 | fore foot starboard",
+   "Hayt ship | Gear 2.5 | fore hip hinge port",
+   "Hayt ship | Gear 2.5 | fore hip hinge starboard",
+   "Hayt ship | Gear 2.5 | fore knee hinge port",
+   "Hayt ship | Gear 2.5 | fore knee hinge starboard",
+   "Hayt ship | Gear 2.5 | fore shin port",
+   "Hayt ship | Gear 2.5 | fore shin starboard",
+   "Hayt ship | Landing gear 2.5",
+   "Hayt ship | Ornithopter 2.5 | Body",
+   "Hayt ship | gear frame",
+   "Hayt | Guild clasp.001",
+   "Hayt | beard hairs",
+   "Hayt | boot -1.001",
+   "Hayt | boot 1.001",
+   "Hayt | boot band -1",
+   "Hayt | boot band 1",
+   "Hayt | boot band ring -1 0",
+   "Hayt | boot band ring -1 1",
+   "Hayt | boot band ring 1 0",
+   "Hayt | boot band ring 1 1",
+   "Hayt | boot buckle -1",
+   "Hayt | boot buckle 1",
+   "Hayt | boot buckle pin -1",
+   "Hayt | boot buckle pin 1",
+   "Hayt | boot sole -1",
+   "Hayt | boot sole 1",
+   "Hayt | boot strap -1",
+   "Hayt | boot strap 1",
+   "Hayt | boot trim -1",
+   "Hayt | boot trim 1",
+   "Hayt | brow hairs",
+   "Hayt | chest disc -1",
+   "Hayt | chest disc 1",
+   "Hayt | coat",
+   "Hayt | coat hem edge.001",
+   "Hayt | coat piping.001",
+   "Hayt | coat skirt",
+   "Hayt | collar edge.001",
+   "Hayt | collar seam cord",
+   "Hayt | cuff -1.001",
+   "Hayt | cuff 1.001",
+   "Hayt | cuff buckle -1",
+   "Hayt | cuff buckle 1",
+   "Hayt | cuff buckle pin -1",
+   "Hayt | cuff buckle pin 1",
+   "Hayt | cuff ring -1 0.001",
+   "Hayt | cuff ring -1 1.001",
+   "Hayt | cuff ring -1 2",
+   "Hayt | cuff ring 1 0.001",
+   "Hayt | cuff ring 1 1.001",
+   "Hayt | cuff ring 1 2",
+   "Hayt | cuff strap -1",
+   "Hayt | cuff strap 1",
+   "Hayt | eyes.001",
+   "Hayt | guides",
+   "Hayt | hair",
+   "Hayt | hair baby hairs",
+   "Hayt | hair flyaways",
+   "Hayt | hair loose locks",
+   "Hayt | hands",
+   "Hayt | head.001",
+   "Hayt | inner collar.001",
+   "Hayt | lash hairs",
+   "Hayt | sash edge 0.001",
+   "Hayt | sash edge 1.001",
+   "Hayt | sash.001",
+   "Hayt | scalp",
+   "Hayt | shoulder board -1",
+   "Hayt | shoulder board 1",
+   "Hayt | shoulder board edge -1",
+   "Hayt | shoulder board edge 1",
+   "Hayt | standing collar.001",
+   "Hayt | teeth.001",
+   "Hayt | trousers.001",
+   "Hayt | yoke edge.001",
+   "Hayt | yoke.001",
+   "Head pad",
+   "Head pad (row 2 left)",
+   "Head pad (row 2 right)",
+   "Head pad (second pilot)",
+   "Head pad piping",
+   "Head pad piping (row 2 left)",
+   "Head pad piping (row 2 right)",
+   "Head pad piping (second pilot)",
+   "Head pad stitching",
+   "Head pad stitching (row 2 left)",
+   "Head pad stitching (row 2 right)",
+   "Head pad stitching (second pilot)",
+   "Heel plate left",
+   "Heel plate right",
+   "Instrument glass",
+   "Landing gear 2.5",
+   "Lap belt left",
+   "Lap belt right",
+   "Lever plate",
+   "Levers",
+   "Light and air box",
+   "Light and air levers",
+   "Loose belt buckle",
+   "Loose belt buckle.001",
+   "Loose belt buckle.002",
+   "Loose belt buckle.003",
+   "Loose belt fittings",
+   "Loose belt fittings.001",
+   "Loose belt fittings.002",
+   "Loose belt fittings.003",
+   "Loose grains",
+   "Loose lap belt -1",
+   "Loose lap belt -1.001",
+   "Loose lap belt -1.002",
+   "Loose lap belt -1.003",
+   "Loose lap belt 1",
+   "Loose lap belt 1.001",
+   "Loose lap belt 1.002",
+   "Loose lap belt 1.003",
+   "Loose shoulder belt -1",
+   "Loose shoulder belt -1.001",
+   "Loose shoulder belt -1.002",
+   "Loose shoulder belt -1.003",
+   "Loose shoulder belt 1",
+   "Loose shoulder belt 1.001",
+   "Loose shoulder belt 1.002",
+   "Loose shoulder belt 1.003",
+   "Lower deck | banner left ",
+   "Lower deck | banner right ",
+   "Lower deck | blown sand",
+   "Lower deck | columned walk",
+   "Lower deck | corner towers",
+   "Lower deck | drains and joints",
+   "Lower deck | edge, cornice and low wall",
+   "Lower deck | landing pads",
+   "Lower deck | landing rings of worn steel",
+   "Lower deck | low wall lamps",
+   "Lower deck | niche lamp",
+   "Lower deck | niche lamp.001",
+   "Lower deck | niche lamp.002",
+   "Lower deck | niche lamp.003",
+   "Lower deck | niche lamp.004",
+   "Lower deck | niche lamp.005",
+   "Lower deck | niche lamp.006",
+   "Lower deck | niche lamp.007",
+   "Lower deck | niche lamp.008",
+   "Lower deck | niche lamp.009",
+   "Lower deck | pad lamps",
+   "Lower deck | palace wall",
+   "Lower deck | path between the ships",
+   "Lower deck | path lamps",
+   "Lower deck | paving",
+   "Lower deck | piers and brackets below",
+   "Lower deck | portal and doors",
+   "Lower deck | portal lamp",
+   "Lower deck | tower bronze and doors",
+   "Lower deck | tower door lamp",
+   "Lower deck | tower door lamp.001",
+   "Lower deck | wall bronze and lamps",
+   "Lower deck | water and fuel posts",
+   "Ornithopter 2.5 | Body",
+   "Pack straps",
+   "Palace landing decks | frame",
+   "Panel cables",
+   "Panel cheeks",
+   "Paul 1.6.2 rig",
+   "Paul at the controls",
+   "Paul at the controls | beard hairs",
+   "Paul at the controls | belt",
+   "Paul at the controls | boot -1",
+   "Paul at the controls | boot 1",
+   "Paul at the controls | boot sole -1",
+   "Paul at the controls | boot sole 1",
+   "Paul at the controls | brow hairs",
+   "Paul at the controls | coat",
+   "Paul at the controls | eyes",
+   "Paul at the controls | forearm wrapping -1",
+   "Paul at the controls | forearm wrapping 1",
+   "Paul at the controls | guides",
+   "Paul at the controls | hair",
+   "Paul at the controls | hair baby hairs",
+   "Paul at the controls | hair flyaways",
+   "Paul at the controls | hands",
+   "Paul at the controls | head",
+   "Paul at the controls | hood edge",
+   "Paul at the controls | hooded mantle",
+   "Paul at the controls | knee guard -1",
+   "Paul at the controls | knee guard 1",
+   "Paul at the controls | lash hairs",
+   "Paul at the controls | neck wrapping",
+   "Paul at the controls | palm wrapping -1",
+   "Paul at the controls | palm wrapping 1",
+   "Paul at the controls | robe skirt",
+   "Paul at the controls | sash",
+   "Paul at the controls | scalp",
+   "Paul at the controls | shin wrapping -1",
+   "Paul at the controls | shin wrapping 1",
+   "Paul at the controls | sleeve hem -1",
+   "Paul at the controls | sleeve hem 1",
+   "Paul at the controls | teeth",
+   "Paul at the controls | thigh buckle -1",
+   "Paul at the controls | thigh buckle 1",
+   "Paul at the controls | thigh buckle pin -1",
+   "Paul at the controls | thigh buckle pin 1",
+   "Paul at the controls | thigh hose -1",
+   "Paul at the controls | thigh hose 1",
+   "Paul at the controls | thigh shell -1",
+   "Paul at the controls | thigh shell 1",
+   "Paul at the controls | trousers",
+   "Paul cut cloak",
+   "Paul | coat",
+   "Paul | forearm wrapping -1.002",
+   "Paul | hands",
+   "Paul | head.002",
+   "Paul | palm wrapping -1.002",
+   "Paul | sleeve hem -1",
+   "Pedal arm left",
+   "Pedal arm right",
+   "Pedal left",
+   "Pedal right",
+   "Pocket left",
+   "Pocket right",
+   "Pocket strap left",
+   "Pocket strap right",
+   "Roof beam",
+   "Roof cables",
+   "Roof fittings",
+   "Roof handle",
+   "Seat back (row 2 left)",
+   "Seat back (row 2 right)",
+   "Seat back (second pilot)",
+   "Seat back piping",
+   "Seat back piping (row 2 left)",
+   "Seat back piping (row 2 right)",
+   "Seat back piping (second pilot)",
+   "Seat back stitching",
+   "Seat back stitching (row 2 left)",
+   "Seat back stitching (row 2 right)",
+   "Seat back stitching (second pilot)",
+   "Seat back.001",
+   "Seat bolsters",
+   "Seat bolsters (row 2 left)",
+   "Seat bolsters (row 2 right)",
+   "Seat bolsters (second pilot)",
+   "Seat carriage",
+   "Seat carriage (row 2 left)",
+   "Seat carriage (row 2 right)",
+   "Seat carriage (second pilot)",
+   "Seat cushion",
+   "Seat cushion (row 2 left)",
+   "Seat cushion (row 2 right)",
+   "Seat cushion (second pilot)",
+   "Seat cushion piping",
+   "Seat cushion piping (row 2 left)",
+   "Seat cushion piping (row 2 right)",
+   "Seat cushion piping (second pilot)",
+   "Seat cushion stitching",
+   "Seat cushion stitching (row 2 left)",
+   "Seat cushion stitching (row 2 right)",
+   "Seat cushion stitching (second pilot)",
+   "Seat damper",
+   "Seat damper (row 2 left)",
+   "Seat damper (row 2 right)",
+   "Seat damper (second pilot)",
+   "Seat rim",
+   "Seat rim (row 2 left)",
+   "Seat rim (row 2 right)",
+   "Seat rim (second pilot)",
+   "Seat shell",
+   "Seat shell (row 2 left)",
+   "Seat shell (row 2 right)",
+   "Seat shell (second pilot)",
+   "Seat side plate left",
+   "Seat side plate left (row 2 left)",
+   "Seat side plate left (row 2 right)",
+   "Seat side plate left (second pilot)",
+   "Seat side plate right",
+   "Seat side plate right (row 2 left)",
+   "Seat side plate right (row 2 right)",
+   "Seat side plate right (second pilot)",
+   "Shoulder belt left",
+   "Shoulder belt right",
+   "Sill roll left",
+   "Sill roll right",
+   "Sill straps left",
+   "Sill straps right",
+   "Spine frames",
+   "Spine lid",
+   "Spine lid stitching",
+   "Spine vents",
+   "Spine.002",
+   "Survival pack",
+   "Upper deck | banner left ",
+   "Upper deck | banner right ",
+   "Upper deck | beam, columns and footing",
+   "Upper deck | blown sand",
+   "Upper deck | drains and joints",
+   "Upper deck | edge, cornice and low wall",
+   "Upper deck | gallery bronze and doors",
+   "Upper deck | gallery columns and roof",
+   "Upper deck | gallery wall",
+   "Upper deck | landing rings of worn steel",
+   "Upper deck | low wall lamps",
+   "Upper deck | niche lamp",
+   "Upper deck | niche lamp.001",
+   "Upper deck | niche lamp.002",
+   "Upper deck | niche lamp.003",
+   "Upper deck | niche lamp.004",
+   "Upper deck | niche lamp.005",
+   "Upper deck | niche lamp.006",
+   "Upper deck | niche lamp.007",
+   "Upper deck | pad lamps",
+   "Upper deck | path to the door",
+   "Upper deck | paving",
+   "Upper deck | portal lamp",
+   "Wall lining left 0",
+   "Wall lining left 1",
+   "Wall lining left 2",
+   "Wall lining left 3",
+   "Wall lining left 4",
+   "Wall lining right 0",
+   "Wall lining right 1",
+   "Wall lining right 2",
+   "Wall lining right 3",
+   "Wall lining right 4",
+   "Wall ribs left",
+   "Wall ribs right",
+   "Water coupling"
+  ],
+  "changed": [
+   [
+    "164 | Control grips • toggles and stops",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "166 | Seat bearing",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Balcony step 00",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "167 | Balcony step 01",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "167 | Balcony step 02",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "167 | Balcony step 03",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "167 | Balcony step 04",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.008",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.009",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.010",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.011",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.012",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.013",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.014",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.015",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.016",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.017",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.018",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.019",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.020",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.021",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.022",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.023",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.024",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.025",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.026",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.027",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Binding.028",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Bronze edging",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Bronze edging.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Elbow gusset",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Elbow gusset.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Finger ridge",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Finger ridge.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Finger ridge.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Finger ridge.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Finger ridge.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Finger ridge.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Finger ridge.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Finger ridge.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Fingertip",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Fingertip.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Fingertip.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Fingertip.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Fingertip.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Fingertip.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Fingertip.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Fingertip.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | First joint",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | First joint.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | First joint.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | First joint.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | First joint.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | First joint.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | First joint.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | First joint.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.008",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.009",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.010",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.011",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.012",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.013",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.014",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.015",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.016",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.017",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.018",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.019",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.020",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.021",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.022",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove digit.023",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.008",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.009",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.010",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.011",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.012",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.013",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.014",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.015",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.016",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.017",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.018",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.019",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.020",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.021",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.022",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove joint.023",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove seam",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove seam.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove seam.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove seam.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove seam.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove seam.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove seam.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove seam.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove web",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove web.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove web.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove web.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove web.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Glove web.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Green insignia",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckle.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckle.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckle.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckle.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckle.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckle.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckle.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckles • Hayt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Knuckles • Paul",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Opposition",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Opposition.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Opposition.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Opposition.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Opposition.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Opposition.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Palm",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Palm.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Paul • mantle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Paul • wrap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Pleats",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Pleats.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Pleats.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Pleats.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Pleats.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Pleats.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Pleats.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Pleats.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Second joint",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Second joint.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Second joint.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Second joint.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Second joint.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Second joint.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Second joint.006",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Second joint.007",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Shoulder mantle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Shoulder mantle.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Sleeve",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Sleeve.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Stitch",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Stitch.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Stitch.002",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Stitch.003",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Stitch.004",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Stitch.005",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Terrace • Basalt support",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Terrace • Companion apron",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Terrace • Coping",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Terrace • Coping.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Thenar",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Thenar.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Thumb joint piping",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Thumb joint piping.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Thumb",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Thumb.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Welt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "167 | Welt.001",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "23 | Duncan | Body",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "23 | Duncan | Gear well port",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "23 | Duncan | Gear well starboard",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "23 | Duncan | Landing blade port",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "23 | Duncan | Landing blade starboard",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Canopy • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Canopy • Swift carbon",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Canopy • Swift titanium",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | back pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belly pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt buckle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 0 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 0",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 1 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 2 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 2",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 3 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 3",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 4 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt pouch 4",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | belt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | boot -1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | boot -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | boot 1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | boot 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | chest pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | chest pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | collar",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | cowl",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | desert suit",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | elbow pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | elbow pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | eye L",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | eye R",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | forearm guard -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | forearm guard 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | glove -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | glove 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | hair",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | head",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | knee guard -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | knee guard 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | lower back pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | nose tube",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | ochre cloak",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | rib pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | shoulder pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | shoulder pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | staff cage",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | staff cords",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | staff core",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | staff shaft",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | staff wrapping",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | suit tubes",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | thigh pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen elder | thigh pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | back pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | belly pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | belt buckle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | belt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | boot -1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | boot -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | boot 1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | boot 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | brow band",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | chest pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | chest pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | collar",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | desert suit",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | elbow pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | elbow pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | eye L",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | eye R",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | face mask",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | forearm guard -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | forearm guard 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | glove -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | glove 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | hair",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | head",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | hood bands",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | hood clips",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | hooded mantle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | knee guard -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | knee guard 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | lower back pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | mouthpiece 0",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | mouthpiece 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | mouthpiece 2",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | neck scarf",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | rib pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | shawl",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | shoulder pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | shoulder pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | suit tubes",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | thigh pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen scout | thigh pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | back pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | band ornament",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belly pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt buckle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 0 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 0",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 1 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 2 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 2",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 3 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 3",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 4 flap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt pouch 4",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | belt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | boot -1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | boot -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | boot 1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | boot 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | chest pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | chest pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | cloak",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | collar",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | desert suit",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | elbow pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | elbow pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | eye L",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | eye R",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | forearm guard -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | forearm guard 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | glove -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | glove 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | hair",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | head band",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | head wrap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | head",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | knee guard -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | knee guard 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | knife blade",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | knife hilt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | lower back pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | neck scarf",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | rib pad",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | shoulder pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | shoulder pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | suit tubes",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | thigh pad -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | thigh pad 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Fremen woman | veil",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Front left • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Front left • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Front left • Swift carbon",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Front left • Swift saddle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Front right • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Front right • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Front right • Swift carbon",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Front right • Swift saddle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | Guild clasp",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | beard",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | boot -1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | boot -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | boot 1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | boot 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | brows",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | cape discs",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | coat hem edge",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | coat piping",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | collar edge",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | cuff -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | cuff 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | cuff ring -1 0",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | cuff ring -1 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | cuff ring 1 0",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | cuff ring 1 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | eyes",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | glove -1",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | glove 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | head",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | inner collar",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | lashes",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | long cape",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | long coat",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | long hair",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | sash edge 0",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | sash edge 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | sash",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | standing collar",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | teeth",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | trousers",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | yoke edge",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Hayt | yoke",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "High court • lights | Basalt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "High court • lights | Gold inlay",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "High court • lights | Landing • ice",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "High court • lights | Slate",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Instruments • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Instruments • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Instruments • Swift carbon",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Instruments • Swift display",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Instruments • Swift enamel",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Instruments • Swift headlamp",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • covered arrivals | Massing • Border",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • covered arrivals | Massing • Chalk",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • covered arrivals | Massing • Deep shadow",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • covered arrivals | Massing • Infill",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • covered arrivals | Massing • Plinth",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • covered arrivals | Massing • Slate",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • covered arrivals | Massing • Stone",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • fluted colonnade | Massing • Chalk",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • fluted colonnade | Massing • Stone",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • projecting terrace | Massing • Body",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • projecting terrace | Massing • Chalk",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • projecting terrace | Massing • Plinth",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • projecting terrace | Massing • Slate",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Irulan • projecting terrace | Massing • Stone",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Keel • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Keel • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Keel • Swift carbon",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Keel • Swift enamel",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Keel • Swift headlamp",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Keel • Swift titanium",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "NJ | 01 • ventral tub",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | 02 • non-slip continuous aisle",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | 03 • raked chin",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | 06 • reinforced dorsal shield",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | 07 • pressure bulkhead and jump kits",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | 09 • tapered tail boom",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Bridge",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Brow • trim and seals",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Contoured glare shield",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Cowl -1",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Cowl 1",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Crew 3",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Crew 4",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Instrument pedestal and grip mounts",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • Lower aft • bearing",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • Lower aft • foil",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • Lower fore • bearing",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • Lower fore • foil",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • Upper aft • bearing",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • Upper aft • foil",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • Upper fore • bearing",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • Upper fore • foil",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | L • drive saddle",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Left • pilot grip",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Observer",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Pilot",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Port | vertical stabilizer",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • Lower aft • bearing",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • Lower aft • foil",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • Lower fore • bearing",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • Lower fore • foil",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • Upper aft • bearing",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • Upper aft • foil",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • Upper fore • bearing",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • Upper fore • foil",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | R • drive saddle",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Right • pilot grip",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Starboard | vertical stabilizer",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Structure C",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Swept shoulder -1",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Swept shoulder 1",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Switch rail and radio",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Troop 1",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Troop 2",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Troop 3",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Troop 4",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Troop 5",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | Troop 6",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | port • aft hatch",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | port • crew hatch",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | port • shoulder and sill",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | starboard • aft hatch",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | starboard • crew hatch",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "NJ | starboard • shoulder and sill",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Body",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Front seat",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Gear well port",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Gear well starboard",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Landing blade port",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Landing blade starboard",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Panel cross bar",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Panel post",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Panel | NJ | Left • pilot grip",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Panel | NJ | Right • pilot grip",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Pilot seat",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Second row port",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Second row starboard",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Side consoles port",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Ornithopter 2.3 | Side consoles starboard",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Paul | eyes",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "Paul | hand -1.001",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "Paul | hand 1.001",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "Paul | palm wrapping -1.001",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "Paul | palm wrapping 1.001",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "Paul | teeth",
+    [
+     "matrix",
+     "vis"
+    ]
+   ],
+   [
+    "Rear left • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rear left • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rear left • Swift carbon",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rear left • Swift saddle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rear right • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rear right • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rear right • Swift carbon",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rear right • Swift saddle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Shrine 01 | Clerk",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Shrine 02 | Desert",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Shrine 03 | Water",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Shrine 04 | Townswoman",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Souk 01 | Clerk",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Souk 02 | Townswoman",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Souk 04 | Water",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Souk 05 | Desert",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Walk 01 | Townswoman",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Resident | Walk 03 | Desert",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor -1 0 • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor -1 0 • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor -1 1 • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor -1 1 • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor -1 2 • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor -1 2 • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor -1 3 • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor -1 3 • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor 1 0 • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor 1 0 • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor 1 1 • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor 1 1 • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor 1 2 • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor 1 2 • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor 1 3 • Swift alloy",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Rotor 1 3 • Swift brass",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | 03 Atreides racing green",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Basalt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Chalk coping",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Door shadow",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Dust limestone",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Gold inlay",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Landing • ice",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Niche lamp",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Palm lattice",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • flight balcony | Slate",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • touchdown | Basalt",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • touchdown | Chalk coping",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • touchdown | Gold inlay",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • touchdown | Landing • ice",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Royal • touchdown | Slate",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Tower | ribs and loggias | Citadel • Milled graphite",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Tower | ribs and loggias | Citadel • Sand bronze",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Tower | ribs and loggias | Citadel • Tungsten",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Tower | ribs and loggias | House • Aged bronze",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Tower | ribs and loggias | House • Atreides green",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Tower | ribs and loggias | House • Pearl grey",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Tower | ribs and loggias | House • Warm limestone",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | damp sand",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | eye L",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | eye R",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | face cloth",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | hair",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | hand -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | hand 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | head",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | hood rim",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | hood stitches",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | ladle bands",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | ladle bowl",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | ladle handle",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | ladle water",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | palm fibre",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | palm leaf bases",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | palm leaf ribs",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | palm leaves",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | palm trunk",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | pot band 0",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | pot band 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | pot band 2",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | pot bar",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | pot body",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | pot foot",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | pot ring",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | pot water",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | shoe -1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | shoe -1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | shoe 1 sole",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | shoe 1",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | skull cap",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | smock seam",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | smock",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | sun hood",
+    [
+     "vis"
+    ]
+   ],
+   [
+    "Water keeper | trousers",
+    [
+     "vis"
+    ]
+   ]
+  ]
+ },
+ "materials": {
+  "count": 575,
+  "removed": [],
+  "added": [
+   "1.6.11g | Hayt distant hair",
+   "1.6.11g | People, baked colours",
+   "163 | Ornithopter 2.3 | cabin lining.001",
+   "163 | Ornithopter 2.3 | canopy glass inner side.001",
+   "163 | Ornithopter 2.3 | canopy glass.001",
+   "163 | Ornithopter 2.3 | dark roof glass.001",
+   "163 | Ornithopter 2.3 | deep graphite.001",
+   "163 | Ornithopter 2.3 | gunmetal.001",
+   "163 | Ornithopter 2.3 | satin titanium.001",
+   "163 | Ornithopter 2.3 | storm graphite.001",
+   "163 | Ornithopter 2.3 | wing skin.001",
+   "2.4 Atreides gold",
+   "2.4 Atreides green enamel",
+   "2.4 amber lamp",
+   "2.4 bare steel",
+   "2.4 dark bronze",
+   "2.4 fine sand",
+   "2.4 floor steel",
+   "2.4 gold cord",
+   "2.4 green leather",
+   "2.4 green sleeve",
+   "2.4 green web",
+   "2.4 handled bronze",
+   "2.4 hard rubber",
+   "2.4 harness web",
+   "2.4 instrument glass",
+   "2.4 instrument gray",
+   "2.4 paint line",
+   "2.4 resting lamp",
+   "2.4 saddle leather",
+   "2.4 sand canvas",
+   "2.4 sand leather",
+   "2.4 sand thread",
+   "2.4 warm lens",
+   "2.4 weathered gray",
+   "2.4 worn gunmetal",
+   "Hayt beard",
+   "Hayt brows",
+   "Hayt eye.001",
+   "Hayt flyaways",
+   "Hayt lashes",
+   "Hayt skin.001",
+   "Hayt strands",
+   "Hayt | old gold",
+   "Hayt | sole leather",
+   "Hayt | tan Guild cloth",
+   "Hayt | tan leather",
+   "Hayt | white Guild wool",
+   "Hayt | white Guild wool with gold hem bands",
+   "Hayt | white kid leather",
+   "Human.teeth_base",
+   "Human.teeth_base.004",
+   "Human.teeth_base.005",
+   "Ornithopter 2.3 | carmine.001",
+   "Ornithopter 2.3 | emerald.001",
+   "Ornithopter 2.3 | exhaust.001",
+   "Ornithopter 2.3 | floor.001",
+   "Ornithopter 2.3 | joint amber.001",
+   "Ornithopter 2.3 | lamp.001",
+   "Ornithopter 2.3 | pearl.001",
+   "Ornithopter 2.3 | seat pad.001",
+   "Ornithopter 2.3 | seat shell.001",
+   "Ornithopter 2.3 | shadow gap.001",
+   "Ornithopter 2.3 | wing membrane.001",
+   "Pads upper | Atreides green granite",
+   "Pads upper | aged bronze",
+   "Pads upper | blown sand",
+   "Pads upper | deck paving",
+   "Pads upper | deep joint",
+   "Pads upper | dull gold",
+   "Pads upper | dust in the joints",
+   "Pads upper | green banner",
+   "Pads upper | landing stone",
+   "Pads upper | pale sandstone",
+   "Pads upper | path sandstone",
+   "Pads upper | warm lamp glass",
+   "Pads upper | weathered gray stone",
+   "Pads upper | worn landing steel",
+   "Pads | Atreides green granite",
+   "Pads | aged bronze",
+   "Pads | blown sand",
+   "Pads | deck paving",
+   "Pads | deep joint",
+   "Pads | dull gold",
+   "Pads | dust in the joints",
+   "Pads | green banner",
+   "Pads | hose",
+   "Pads | landing stone",
+   "Pads | lit window",
+   "Pads | pale sandstone",
+   "Pads | path sandstone",
+   "Pads | warm lamp glass",
+   "Pads | weathered gray stone",
+   "Pads | worn landing steel",
+   "Paul at the controls beard",
+   "Paul at the controls brows",
+   "Paul at the controls eye.001",
+   "Paul at the controls flyaways",
+   "Paul at the controls hand skin",
+   "Paul at the controls lashes",
+   "Paul at the controls skin.001",
+   "Paul at the controls strands",
+   "Paul beard",
+   "Paul brows",
+   "Paul eye.001",
+   "Paul flyaways",
+   "Paul hand skin",
+   "Paul lashes",
+   "Paul skin.001",
+   "Paul strands",
+   "Paul | belt leather",
+   "Paul | belt leather.001",
+   "Paul | boot leather",
+   "Paul | boot leather.001",
+   "Paul | hose",
+   "Paul | hose.001",
+   "Paul | mantle inside",
+   "Paul | mantle inside.001",
+   "Paul | neck cloth",
+   "Paul | neck cloth.001",
+   "Paul | robe, dark earth",
+   "Paul | robe, dark earth.001",
+   "Paul | robe, dark earth.002",
+   "Paul | robe, dark earth.003",
+   "Paul | sole leather",
+   "Paul | sole leather.001",
+   "Paul | stillsuit shell",
+   "Paul | stillsuit shell.001",
+   "Paul | stillsuit skin",
+   "Paul | stillsuit skin.001",
+   "Paul | undyed linen",
+   "Paul | undyed linen.001",
+   "Paul | worn bronze",
+   "Paul | worn bronze.001",
+   "Paul | wrapping linen",
+   "Paul | wrapping linen.001"
+  ],
+  "changed": []
+ },
+ "groups": {
+  "count": 126,
+  "removed": [],
+  "added": [
+   ".shape_range.001",
+   ".shape_range.002",
+   ".shape_range.003",
+   "Attachment Info.001",
+   "Attachment Info.002",
+   "Attachment Info.003",
+   "Clump Hair Curves.001",
+   "Clump Hair Curves.002",
+   "Clump Hair Curves.003",
+   "Create Guide Index Map.001",
+   "Create Guide Index Map.002",
+   "Create Guide Index Map.003",
+   "Curl Hair Curves",
+   "Curve Info.001",
+   "Curve Info.002",
+   "Curve Info.003",
+   "Curve Root.001",
+   "Curve Root.002",
+   "Curve Root.003",
+   "Curve Segment.001",
+   "Curve Segment.002",
+   "Curve Segment.003",
+   "Curve Tip.001",
+   "Curve Tip.002",
+   "Curve Tip.003",
+   "Frizz Hair Curves.001",
+   "Frizz Hair Curves.002",
+   "Frizz Hair Curves.003",
+   "Get Attachment Surface.001",
+   "Get Attachment Surface.002",
+   "Get Attachment Surface.003",
+   "Get Hair Surface Geometry.001",
+   "Get Hair Surface Geometry.002",
+   "Get Hair Surface Geometry.003",
+   "Get Rest Geometry.001",
+   "Get Rest Geometry.002",
+   "Get Rest Geometry.003",
+   "Hair Curves Noise.001",
+   "Hair Curves Noise.002",
+   "Hair Curves Noise.003",
+   "Hayt groom",
+   "Interpolate Hair Curves.001",
+   "Interpolate Hair Curves.002",
+   "Interpolate Hair Curves.003",
+   "Paul at the controls groom",
+   "Redistribute Curve Points.001",
+   "Redistribute Curve Points.002",
+   "Redistribute Curve Points.003",
+   "Rest Surface.001",
+   "Rest Surface.002",
+   "Rest Surface.003",
+   "Restore Curve Segment Length.001",
+   "Restore Curve Segment Length.002",
+   "Restore Curve Segment Length.003",
+   "Set Hair Curve Profile.001",
+   "Set Hair Curve Profile.002",
+   "Set Hair Curve Profile.003",
+   "Trim Hair Curves.001",
+   "Trim Hair Curves.002",
+   "Trim Hair Curves.003"
+  ],
+  "changed": []
+ },
+ "lights": {
+  "count": 76,
+  "removed": [],
+  "added": [
+   "2.4 cabin fill",
+   "2.4 far footwell lamp",
+   "2.4 footwell lamp",
+   "2.4 pedal lamp -1",
+   "2.4 pedal lamp 1",
+   "2.4 reading lamp",
+   "2.4 reading lamp.001",
+   "2.4 roof bounce",
+   "2.4 roof bounce.001",
+   "2.4 wall lamp",
+   "Lower deck | niche lamp",
+   "Lower deck | niche lamp.001",
+   "Lower deck | niche lamp.002",
+   "Lower deck | niche lamp.003",
+   "Lower deck | niche lamp.004",
+   "Lower deck | niche lamp.005",
+   "Lower deck | niche lamp.006",
+   "Lower deck | niche lamp.007",
+   "Lower deck | niche lamp.008",
+   "Lower deck | niche lamp.009",
+   "Lower deck | portal lamp",
+   "Lower deck | tower door lamp",
+   "Lower deck | tower door lamp.001",
+   "Upper deck | niche lamp",
+   "Upper deck | niche lamp.001",
+   "Upper deck | niche lamp.002",
+   "Upper deck | niche lamp.003",
+   "Upper deck | niche lamp.004",
+   "Upper deck | niche lamp.005",
+   "Upper deck | niche lamp.006",
+   "Upper deck | niche lamp.007",
+   "Upper deck | portal lamp"
+  ],
+  "changed": []
+ },
+ "cameras": {
+  "count": 44,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "worlds": {
+  "count": 1,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "collections": {
+  "count": 390,
+  "removed": [],
+  "added": [
+   "1.6.11g | Cockpit 2.4",
+   "1.6.11g | Hayt",
+   "1.6.11g | Landing gear 2.5",
+   "1.6.11g | Old palace parts, trimmed for the new decks",
+   "1.6.11g | Palace landing decks 2.0",
+   "1.6.11g | Paul, arm in the clasp",
+   "1.6.11g | People, light versions",
+   "2.4 column",
+   "2.4 floor",
+   "2.4 harness on Paul",
+   "2.4 instruments",
+   "2.4 lamps",
+   "2.4 loose belts",
+   "2.4 loose belts on the pilot seat",
+   "2.4 other seats",
+   "2.4 pedals",
+   "2.4 roof",
+   "2.4 seat",
+   "2.4 spine",
+   "2.4 walls",
+   "Cockpit 2.4",
+   "Hayt",
+   "Irulan's deck 2.0",
+   "Landing gear 2.5",
+   "Landing gear 2.5, Hayt's ship",
+   "Palace landing decks 2.0",
+   "Paul at the controls",
+   "Royal deck 2.0"
+  ],
+  "changed": []
+ },
+ "render": true,
+ "images": {
+  "count": 13,
+  "removed": [],
+  "added": [
+   "Pads | damp map lower",
+   "Pads | damp map upper",
+   "Pads | wear map lower",
+   "Pads | wear map upper",
+   "middleage_lightskinned_male_diffuse.png",
+   "middleage_lightskinned_male_diffuse.png.001",
+   "middleage_lightskinned_male_diffuse.png.002",
+   "teeth.png",
+   "teeth.png.004",
+   "teeth.png.005",
+   "young_lightskinned_male_diffuse.png.001",
+   "young_lightskinned_male_diffuse_Bronze.png.001"
+  ],
+  "changed": [
+   "Zenith • palace quarter.001",
+   "eyelashes01.png",
+   "eyelashes01.png.001",
+   "teeth.png.001",
+   "teeth.png.002",
+   "teeth.png.003",
+   "young_lightskinned_female_diffuse.png",
+   "young_lightskinned_female_diffuse.png.001",
+   "young_lightskinned_male_diffuse.png",
+   "young_lightskinned_male_diffuse_Bronze.png"
+  ]
+ },
+ "actions": {
+  "count": 230,
+  "removed": [],
+  "added": [
+   "1.6.11g | Hayt, distant hairAction",
+   "1.6.11g | Hayt, distantAction",
+   "Belt buckle on PaulAction",
+   "Belt fittings on PaulAction",
+   "Gear 2.5 | Cover aft hip front hinge portAction",
+   "Gear 2.5 | Cover aft hip front hinge starboardAction",
+   "Gear 2.5 | Cover aft hip rear hinge portAction",
+   "Gear 2.5 | Cover aft hip rear hinge starboardAction",
+   "Gear 2.5 | Cover aft long hinge portAction",
+   "Gear 2.5 | Cover aft long hinge starboardAction",
+   "Gear 2.5 | Cover fore hip front hinge portAction",
+   "Gear 2.5 | Cover fore hip front hinge starboardAction",
+   "Gear 2.5 | Cover fore hip rear hinge portAction",
+   "Gear 2.5 | Cover fore hip rear hinge starboardAction",
+   "Gear 2.5 | Cover fore long hinge portAction",
+   "Gear 2.5 | Cover fore long hinge starboardAction",
+   "Gear 2.5 | aft ankle hinge portAction",
+   "Gear 2.5 | aft ankle hinge starboardAction",
+   "Gear 2.5 | aft hip hinge portAction",
+   "Gear 2.5 | aft hip hinge starboardAction",
+   "Gear 2.5 | aft knee hinge portAction",
+   "Gear 2.5 | aft knee hinge starboardAction",
+   "Gear 2.5 | fore ankle hinge portAction",
+   "Gear 2.5 | fore ankle hinge starboardAction",
+   "Gear 2.5 | fore hip hinge portAction",
+   "Gear 2.5 | fore hip hinge starboardAction",
+   "Gear 2.5 | fore knee hinge portAction",
+   "Gear 2.5 | fore knee hinge starboardAction",
+   "Hayt 1.6.2 | walk and clasp.001",
+   "Hayt | Guild clasp.001Action",
+   "Hayt | beard hairsAction",
+   "Hayt | boot -1.001Action",
+   "Hayt | boot 1.001Action",
+   "Hayt | boot band -1Action",
+   "Hayt | boot band 1Action",
+   "Hayt | boot band ring -1 0Action",
+   "Hayt | boot band ring -1 1Action",
+   "Hayt | boot band ring 1 0Action",
+   "Hayt | boot band ring 1 1Action",
+   "Hayt | boot buckle -1Action",
+   "Hayt | boot buckle 1Action",
+   "Hayt | boot buckle pin -1Action",
+   "Hayt | boot buckle pin 1Action",
+   "Hayt | boot sole -1Action",
+   "Hayt | boot sole 1Action",
+   "Hayt | boot strap -1Action",
+   "Hayt | boot strap 1Action",
+   "Hayt | boot trim -1Action",
+   "Hayt | boot trim 1Action",
+   "Hayt | brow hairsAction",
+   "Hayt | chest disc -1Action",
+   "Hayt | chest disc 1Action",
+   "Hayt | coat hem edge.001Action",
+   "Hayt | coat piping.001Action",
+   "Hayt | coat skirtAction",
+   "Hayt | coatAction",
+   "Hayt | collar edge.001Action",
+   "Hayt | collar seam cordAction",
+   "Hayt | cuff -1.001Action",
+   "Hayt | cuff 1.001Action",
+   "Hayt | cuff buckle -1Action",
+   "Hayt | cuff buckle 1Action",
+   "Hayt | cuff buckle pin -1Action",
+   "Hayt | cuff buckle pin 1Action",
+   "Hayt | cuff ring -1 0.001Action",
+   "Hayt | cuff ring -1 1.001Action",
+   "Hayt | cuff ring -1 2Action",
+   "Hayt | cuff ring 1 0.001Action",
+   "Hayt | cuff ring 1 1.001Action",
+   "Hayt | cuff ring 1 2Action",
+   "Hayt | cuff strap -1Action",
+   "Hayt | cuff strap 1Action",
+   "Hayt | eyes.001Action",
+   "Hayt | hair baby hairsAction",
+   "Hayt | hair flyawaysAction",
+   "Hayt | hair loose locksAction",
+   "Hayt | hairAction",
+   "Hayt | handsAction",
+   "Hayt | head.001Action",
+   "Hayt | inner collar.001Action",
+   "Hayt | lash hairsAction",
+   "Hayt | sash edge 0.001Action",
+   "Hayt | sash edge 1.001Action",
+   "Hayt | sash.001Action",
+   "Hayt | shoulder board -1Action",
+   "Hayt | shoulder board 1Action",
+   "Hayt | shoulder board edge -1Action",
+   "Hayt | shoulder board edge 1Action",
+   "Hayt | standing collar.001Action",
+   "Hayt | teeth.001Action",
+   "Hayt | trousers.001Action",
+   "Hayt | yoke edge.001Action",
+   "Hayt | yoke.001Action",
+   "Lap belt leftAction",
+   "Lap belt rightAction",
+   "Loose belt buckle.003Action",
+   "Loose belt fittings.003Action",
+   "Loose lap belt -1.003Action",
+   "Loose lap belt 1.003Action",
+   "Loose shoulder belt -1.003Action",
+   "Loose shoulder belt 1.003Action",
+   "Paul 1.6.2 | walk and clasp.001",
+   "Paul at the controls | beltAction",
+   "Paul at the controls | boot -1Action",
+   "Paul at the controls | boot 1Action",
+   "Paul at the controls | boot sole -1Action",
+   "Paul at the controls | boot sole 1Action",
+   "Paul at the controls | coatAction",
+   "Paul at the controls | forearm wrapping -1Action",
+   "Paul at the controls | forearm wrapping 1Action",
+   "Paul at the controls | handsAction",
+   "Paul at the controls | knee guard -1Action",
+   "Paul at the controls | knee guard 1Action",
+   "Paul at the controls | neck wrappingAction",
+   "Paul at the controls | palm wrapping -1Action",
+   "Paul at the controls | palm wrapping 1Action",
+   "Paul at the controls | robe skirtAction",
+   "Paul at the controls | sashAction",
+   "Paul at the controls | shin wrapping -1Action",
+   "Paul at the controls | shin wrapping 1Action",
+   "Paul at the controls | sleeve hem -1Action",
+   "Paul at the controls | sleeve hem 1Action",
+   "Paul at the controls | thigh buckle -1Action",
+   "Paul at the controls | thigh buckle 1Action",
+   "Paul at the controls | thigh buckle pin -1Action",
+   "Paul at the controls | thigh buckle pin 1Action",
+   "Paul at the controls | thigh hose -1Action",
+   "Paul at the controls | thigh hose 1Action",
+   "Paul at the controls | thigh shell -1Action",
+   "Paul at the controls | thigh shell 1Action",
+   "Paul at the controls | trousersAction",
+   "Paul cut cloakAction",
+   "Paul | coatAction",
+   "Paul | forearm wrapping -1.002Action",
+   "Paul | handsAction",
+   "Paul | palm wrapping -1.002Action",
+   "Paul | sleeve hem -1Action",
+   "Shoulder belt leftAction",
+   "Shoulder belt rightAction"
+  ],
+  "changed": []
+ },
+ "time": true
+}
