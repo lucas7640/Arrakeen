@@ -1,0 +1,693 @@
+{
+ "meshes": {
+  "count": 6736,
+  "removed": [],
+  "added": [
+   "Bazaar | Stallholder roster",
+   "Bazaar | Streamers"
+  ],
+  "changed": []
+ },
+ "shape": {
+  "count": 0,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "objects": {
+  "count": 9383,
+  "removed": [],
+  "added": [
+   "Bazaar | Pavilion streamers",
+   "Bazaar | Stallholders"
+  ],
+  "changed": [
+   [
+    "Palace shops • 01",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 02",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 03",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 04",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 05",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 06",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 07",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 08",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 09",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 10",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 11",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 12",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 13",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 14",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 15",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 16",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 17",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 18",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 19",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 20",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 21",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 22",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 23",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 24",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 25",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 26",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 27",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 28",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 29",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 30",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 31",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 32",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 33",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 34",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 35",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 36",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 37",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 38",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 39",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 40",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 41",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 42",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 43",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 44",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 45",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 46",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 47",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 48",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 49",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 50",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 51",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 52",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 53",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 54",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 55",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 56",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 57",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 58",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 59",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 60",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 61",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 62",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 63",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 64",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 65",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 66",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 67",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 68",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 69",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 70",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 71",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 72",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 73",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 74",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 75",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 76",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 77",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 78",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 79",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 80",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 81",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 82",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 83",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 84",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 85",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 86",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 87",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 88",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 89",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 90",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 91",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 92",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 93",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 94",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 95",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 96",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 97",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 98",
+    [
+     "mods"
+    ]
+   ],
+   [
+    "Palace shops • 99",
+    [
+     "mods"
+    ]
+   ]
+  ]
+ },
+ "materials": {
+  "count": 575,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "groups": {
+  "count": 108,
+  "removed": [],
+  "added": [
+   "Bazaar | Canopy wind",
+   "Bazaar | Gust field",
+   "Bazaar | Streamer wind",
+   "Bazaar | Trading gestures",
+   "Bazaar | Ward awning wind"
+  ],
+  "changed": [
+   "Wards | Bazaar2",
+   "Wards | Bazaar5"
+  ]
+ },
+ "lights": {
+  "count": 76,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "cameras": {
+  "count": 44,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "worlds": {
+  "count": 1,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "collections": {
+  "count": 386,
+  "removed": [],
+  "added": [
+   "172c | Bazaar • market life"
+  ],
+  "changed": []
+ },
+ "render": true,
+ "images": {
+  "count": 13,
+  "removed": [],
+  "added": [],
+  "changed": [
+   "Zenith • palace quarter.001",
+   "eyelashes01.png",
+   "eyelashes01.png.001",
+   "teeth.png.001",
+   "teeth.png.002",
+   "teeth.png.003",
+   "young_lightskinned_female_diffuse.png",
+   "young_lightskinned_female_diffuse.png.001",
+   "young_lightskinned_male_diffuse.png",
+   "young_lightskinned_male_diffuse_Bronze.png"
+  ]
+ },
+ "actions": {
+  "count": 229,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "time": true
+}

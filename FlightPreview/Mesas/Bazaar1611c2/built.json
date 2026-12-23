@@ -1,0 +1,15 @@
+{
+ "rows": 99,
+ "canopies": {
+  "1": 198,
+  "2": 108,
+  "4": 45
+ },
+ "meshes": 34,
+ "clothVertices": 71328,
+ "rigidVertices": 132844,
+ "wardModules": 1141,
+ "streamers": 45,
+ "stallholders": 160,
+ "countersTested": 593
+}

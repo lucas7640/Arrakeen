@@ -1,0 +1,111 @@
+{
+ "meshes": {
+  "count": 6737,
+  "removed": [],
+  "added": [
+   "Works | Crane",
+   "Works | Crane frame",
+   "Works | Crane hoist",
+   "Works | Crane trolley",
+   "Works | Freight circuit",
+   "Works | Harvester pulling up",
+   "Works | Sled • copper",
+   "Works | Sled • plaster",
+   "Works | Sled • red",
+   "Works | Sled • sand"
+  ],
+  "changed": []
+ },
+ "shape": {
+  "count": 0,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "objects": {
+  "count": 9384,
+  "removed": [],
+  "added": [
+   "Works | Crane",
+   "Works | Crane frame",
+   "Works | Crane hoist",
+   "Works | Crane trolley",
+   "Works | Freight circuit",
+   "Works | Harvester pulling up",
+   "Works | Route A",
+   "Works | Sled • copper",
+   "Works | Sled • plaster",
+   "Works | Sled • red",
+   "Works | Sled • sand"
+  ],
+  "changed": []
+ },
+ "materials": {
+  "count": 575,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "groups": {
+  "count": 109,
+  "removed": [],
+  "added": [
+   "Works | Crane",
+   "Works | Crane hoist",
+   "Works | Freight circuit",
+   "Works | Harvester pulling up"
+  ],
+  "changed": []
+ },
+ "lights": {
+  "count": 76,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "cameras": {
+  "count": 44,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "worlds": {
+  "count": 1,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "collections": {
+  "count": 387,
+  "removed": [],
+  "added": [
+   "173a | Works • receiving yard"
+  ],
+  "changed": []
+ },
+ "render": true,
+ "images": {
+  "count": 13,
+  "removed": [],
+  "added": [],
+  "changed": [
+   "Zenith • palace quarter.001",
+   "eyelashes01.png",
+   "eyelashes01.png.001",
+   "teeth.png.001",
+   "teeth.png.002",
+   "teeth.png.003",
+   "young_lightskinned_female_diffuse.png",
+   "young_lightskinned_female_diffuse.png.001",
+   "young_lightskinned_male_diffuse.png",
+   "young_lightskinned_male_diffuse_Bronze.png"
+  ]
+ },
+ "actions": {
+  "count": 229,
+  "removed": [],
+  "added": [],
+  "changed": []
+ },
+ "time": true
+}

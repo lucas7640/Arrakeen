@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<!--
+REVIEW PAGE TEMPLATE for Lucas's Arrakis reviews (2026-12-22). Ratings, notes and numbered pins, sent together with one button.
+RULE (Lucas, 2026-12-22): a page shows only new or changed pictures, and a new version replaces the old set. Take off everything he has already reviewed.
+An unrated picture is not an open item if Lucas already approved the same thing earlier. Do not show it again and do not ask for a rating.
+How to use it:
+1. Copy this file to your page folder as index.html. Never edit this template for one page.
+2. Change <title>, the claude:search text, and the PAGE block at the start of the script. Nothing else has to change.
+   - key: a new, unique word per page. Ratings are stored in the browser under it. When you update a page that has ratings, keep its key and the ids of unchanged items. A changed picture gets a new id, so it starts without the old rating and notes.
+   - card (optional): small swatches side by side, like a sample card. Tapping one opens it large. evening is an optional second picture.
+   - views (optional): large pictures as a slideshow. Picture files lie next to index.html.
+3. The page must declare the capability {"comments": {}} (declare_capabilities: on an existing page BEFORE you publish this code, on a new page after the first publish).
+   Without it, or when no Claude chat can receive the message, the page offers Copy instead of Send.
+4. "Send everything" posts ONE message as a comment sent to Claude, in the chat that published the page last. Over 4 KB it goes as several comments in one thread, and only the last one wakes Claude: read the whole thread.
+   Only what is new or changed since the last send goes out. Ratings, notes and pins that were already sent stay visible on the page but are never sent twice.
+5. Pins are given as percent across and percent down, measured from the picture's top left corner.
+-->
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Review page template</title>
+<meta name="claude:search" content="Review page with pictures. Each picture takes a rating, a note and numbered pins, and one button sends everything together.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#e7e4df,#171513);--ink:light-dark(#171513,#ece7df);--mut:light-dark(#5d5750,#a59d92);--acc:#c8371e;--pan:light-dark(#fff,#221f1c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 "Schibsted Grotesk",system-ui,sans-serif;overflow-x:clip}
+header,main{max-width:1240px;margin:0 auto;padding:16px}
+main{padding-top:0;padding-bottom:150px}
+h1{font-size:clamp(30px,5vw,46px);line-height:1.05;margin:8px 0 6px}
+h2{font-size:26px;line-height:1.15;margin:32px 0 6px}
+#cardbox h2{margin-top:4px}
+h3{font-size:20px;line-height:1.2;margin:0}
+p{margin:0 0 8px;max-width:72ch}
+.mut{color:var(--mut)}
+button{font:700 16px/1.2 "Schibsted Grotesk",system-ui,sans-serif;color:inherit;cursor:pointer}
+button:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+textarea{width:100%;font:16px/1.4 "Schibsted Grotesk",system-ui,sans-serif;min-height:56px;padding:8px;border-radius:8px;border:1px solid var(--mut);background:transparent;color:var(--ink)}
+.solid{min-height:44px;padding:0 18px;border-radius:8px;border:0;background:var(--ink);color:var(--bg)}
+.line{min-height:44px;padding:0 14px;border-radius:8px;border:1px solid var(--mut);background:transparent}
+.rate{display:flex;gap:8px;flex-wrap:wrap}
+.rate button{min-height:44px;padding:0 16px;border-radius:8px;border:1px solid var(--mut);background:transparent}
+.rate button[aria-pressed=true]{background:var(--acc);border-color:var(--acc);color:#fff}
+.card{background:var(--pan);border-radius:6px;padding:16px;display:grid;gap:22px 14px;grid-template-columns:repeat(5,minmax(0,1fr))}
+.tile{display:flex;flex-direction:column}
+.chip{flex:none;position:relative;display:block;width:100%;padding:0;border:0;background:none}
+.chip img{display:block;width:100%;aspect-ratio:1;object-fit:cover}
+.chip img.eve{aspect-ratio:4/1;margin-top:3px}
+.chip b{position:absolute;right:6px;top:6px;background:var(--acc);color:#fff;border-radius:12px;padding:3px 9px;font-size:13px}
+.chip b:empty{display:none}
+.tile h3{font-size:18px;margin-top:8px}
+.tile p{font-size:14px;line-height:1.35;margin:2px 0 8px}
+.tile .rate{margin-top:auto;display:grid;grid-template-columns:1fr 1fr;gap:5px}
+.tile .rate button{font-size:13px;padding:0 2px}
+.track{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;gap:16px;scrollbar-width:thin;align-items:flex-start}
+.slide{flex:0 0 100%;scroll-snap-align:center;background:var(--pan);border-radius:10px;overflow:hidden}
+.shot{position:relative;cursor:crosshair}
+.shot img{display:block;width:100%;height:auto}
+.pin{position:absolute;width:32px;height:32px;margin:-16px 0 0 -16px;padding:0;border-radius:50%;border:2px solid #fff;background:var(--acc);color:#fff;font-size:15px;box-shadow:0 1px 5px #0009}
+.cap{padding:12px 14px 16px;display:grid;gap:10px}
+.cap p{margin:0}
+.pins{display:grid;gap:8px;margin:0;padding:0;list-style:none}
+.pins li{display:grid;grid-template-columns:32px minmax(0,1fr) auto;gap:8px;align-items:start}
+.pins i{font:700 15px/32px "Schibsted Grotesk",system-ui,sans-serif;width:32px;height:32px;text-align:center;border-radius:50%;background:var(--acc);color:#fff}
+.pins textarea{min-height:44px}
+nav{display:flex;gap:10px;align-items:center;margin:14px 0;flex-wrap:wrap}
+dialog{width:min(860px,100% - 20px);max-height:92vh;overflow:auto;padding:0;border:0;border-radius:10px;background:var(--pan);color:var(--ink)}
+dialog::backdrop{background:#000a}
+dialog .shot{max-width:min(100%,64vh);margin:0 auto}
+dialog .top{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:10px 14px}
+.bar{position:fixed;left:0;right:0;bottom:0;background:var(--ink);color:var(--bg);z-index:5}
+.bar>div{max-width:1240px;margin:0 auto;padding:10px 16px;display:flex;gap:8px 14px;align-items:center;flex-wrap:wrap}
+.bar p{flex:1 1 260px;margin:0;font-size:15px;line-height:1.3}
+.bar .send{min-height:44px;padding:0 20px;border:0;border-radius:8px;background:var(--acc);color:#fff}
+.bar .send:disabled{opacity:.55;cursor:default}
+.bar .line{border-color:currentColor}
+details{margin-top:18px}summary{cursor:pointer;min-height:44px;display:flex;align-items:center;font-weight:700}
+#text{min-height:220px}
+@media(max-width:1000px){.card{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:600px){.card{grid-template-columns:repeat(2,minmax(0,1fr));padding:10px;gap:20px 10px}main{padding-bottom:190px}}
+</style>
+</head>
+<body>
+<header><h1 id="h1"></h1><p id="intro"></p></header>
+<main>
+<section id="cardbox" hidden><h2 id="cardtitle"></h2><p class="mut" id="cardtext"></p><div class="card" id="card"></div></section>
+<section id="viewbox" hidden><h2 id="viewtitle"></h2>
+<nav><button class="solid" id="prev">Previous</button><b id="pos"></b><button class="solid" id="next">Next</button><span class="mut">Click a spot on the picture to drop a pin.</span></nav>
+<div class="track" id="track"></div></section>
+<details><summary>Read the message before you send it</summary><textarea id="text" readonly aria-label="Your message"></textarea></details>
+</main>
+<dialog id="big"></dialog>
+<div class="bar"><div><p id="state" role="status"></p><button class="line" id="copy">Copy</button><button class="send" id="send">Send everything</button></div></div>
+<script>
+{
+/* ---------- change this block for each page ---------- */
+const PIC=(a,b)=>"data:image/svg+xml,"+encodeURIComponent(`<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900"><rect width="1600" height="900" fill="${a}"/><circle cx="1000" cy="380" r="210" fill="${b}"/></svg>`);
+const PAGE={
+key:"review-template-example",
+h1:"Review page template",
+intro:"Rate each picture, click a spot to drop a pin, and send everything together at the end.",
+cardTitle:"Sample card",
+cardText:"Tap a swatch to see it large and drop pins.",
+card:[
+{id:"m_one",img:PIC("#b98d62","#a67a50"),evening:PIC("#c96f3c","#a9552a"),name:"First material",text:"Where it goes."},
+{id:"m_two",img:PIC("#8d8578","#7a7266"),name:"Second material",text:"Where it goes."}],
+viewTitle:"Pictures",
+views:[
+{id:"01_first",img:PIC("#6f7f8c","#c9b18a"),name:"First picture",text:"What to look at."},
+{id:"02_second",img:PIC("#4f5f4c","#d9c7a0"),name:"Second picture",text:"What to look at."}]
+};
+/* ---------- end of the block ---------- */
+
+const RATES=["Really bad","Neutral","Good","Really good"];
+const $=i=>document.getElementById(i),esc=s=>String(s).replace(/[&<>"']/g,c=>"&#"+c.charCodeAt(0)+";");
+const card=PAGE.card||[],views=PAGE.views||[],all=[...card,...views],item=id=>all.find(v=>v.id===id);
+let saved={},stored=true;
+const load=()=>{try{return JSON.parse(localStorage.getItem(PAGE.key)||"{}")||{}}catch(e){stored=false;return {}}};
+const rec=id=>saved[id]||(saved[id]={}),pinsOf=id=>(saved[id]&&saved[id].pins)||[];
+
+const rateHtml=v=>`<div class="rate" role="group" aria-label="Rating for ${esc(v.name)}">${RATES.map(r=>`<button data-rate="${esc(v.id)}" data-r="${r}" aria-pressed="false">${r}</button>`).join("")}</div>`;
+const bigHtml=(v,n,close)=>`${close?`<div class="top"><h3>${esc(v.name)}</h3><button class="solid" data-close>Close</button></div>`:""}<div class="shot" data-shot="${esc(v.id)}"><img src="${esc(v.img)}" alt="${esc(v.name)}" draggable="false"><div data-dots="${esc(v.id)}"></div></div><div class="cap">${close?"":`<h3>${n}. ${esc(v.name)}</h3>`}<p class="mut">${esc(v.text)}</p><ol class="pins" data-list="${esc(v.id)}"></ol>${rateHtml(v)}<textarea data-note="${esc(v.id)}" id="note-${esc(v.id)}" aria-label="Note on ${esc(v.name)}" placeholder="Note (optional)"></textarea></div>`;
+
+const paintPins=id=>{
+  const p=pinsOf(id);
+  document.querySelectorAll(`[data-dots="${id}"]`).forEach(e=>e.innerHTML=p.map((q,i)=>`<button class="pin" data-pin="${i}" style="left:${+q.x}%;top:${+q.y}%" aria-label="Pin ${i+1}. Arrow keys move it.">${i+1}</button>`).join(""));
+  document.querySelectorAll(`[data-list="${id}"]`).forEach(e=>{e.innerHTML=p.map((q,i)=>`<li><i>${i+1}</i><textarea data-pinnote="${i}" aria-label="Note for pin ${i+1}" placeholder="What should change here?"></textarea><button class="line" data-del="${i}" aria-label="Delete pin ${i+1}">Delete</button></li>`).join("");e.querySelectorAll("textarea").forEach((t,i)=>t.value=p[i].t||"")});
+};
+const clean=s=>String(s||"").replace(/[\u0000-\u001f\u007f]+/g," ").trim();
+/* what was already sent is kept per item in saved[id].sent, so the next message holds only what is new or changed */
+const pinKey=q=>JSON.stringify([+q.x,+q.y,clean(q.t)]),sig=id=>({r:(saved[id]||{}).r||"",n:clean((saved[id]||{}).n),p:pinsOf(id).map(pinKey)});
+const fresh=v=>{const a=sig(v.id),b=(saved[v.id]||{}).sent||{r:"",n:"",p:[]},now=a.p.map(k=>JSON.parse(k));
+  return {r:a.r!==b.r,n:a.n!==b.n,p:a.p.map((k,i)=>i).filter(i=>!b.p.includes(a.p[i])),gone:b.p.map(k=>JSON.parse(k)).filter(g=>!now.some(q=>(q[0]===g[0]&&q[1]===g[1])||(g[2]&&q[2]===g[2])))}};
+const changed=()=>all.some(v=>{const f=fresh(v);return f.r||f.n||f.p.length||f.gone.length});
+const message=()=>{
+  const out=[`${PAGE.h1}: my review`],L=v=>views.includes(v)?`Picture ${views.indexOf(v)+1}, ${v.name}`:v.name,F=all.map(v=>[v,fresh(v)]);
+  const rated=F.filter(([v,f])=>f.r),noted=F.filter(([v,f])=>f.n||f.p.length||f.gone.length);
+  if(rated.length)out.push("","RATINGS",...rated.map(([v])=>`${L(v)}: ${saved[v.id].r||"rating removed"}`));
+  if(noted.length)out.push("","NOTES");
+  for(const [v,f] of noted){out.push(`${L(v)}:`);if(f.n)out.push(clean(saved[v.id].n)?`- Note: ${clean(saved[v.id].n)}`:"- Note removed");
+    for(const i of f.p){const q=pinsOf(v.id)[i];out.push(`- Pin ${i+1} (${Math.round(q.x)}% across, ${Math.round(q.y)}% down): ${clean(q.t)||"no text"}`)}
+    for(const g of f.gone)out.push(`- Pin removed (${Math.round(g[0])}% across, ${Math.round(g[1])}% down): ${g[2]||"no text"}`)}
+  return out.join("\n");
+};
+/* pages that sent a review before this change: take what stands in the last message as sent */
+const migrate=()=>{const s=saved._sent;if(!s||s.items||!s.text)return;const lines=s.text.split("\n");
+  for(const v of all){const x=saved[v.id];if(!x||x.sent)continue;const a=sig(v.id);
+    x.sent={r:a.r&&lines.some(l=>l.endsWith(`${v.name}: ${a.r}`))?a.r:"",n:a.n&&lines.includes(`- Note: ${a.n}`)?a.n:"",p:pinsOf(v.id).filter(q=>lines.some(l=>l.startsWith("- Pin ")&&l.endsWith(`(${Math.round(q.x)}% across, ${Math.round(q.y)}% down): ${clean(q.t)||"no text"}`))).map(pinKey)}}
+  s.items=true};const count=()=>({r:all.filter(v=>(saved[v.id]||{}).r).length,p:all.reduce((a,v)=>a+pinsOf(v.id).length,0),n:all.filter(v=>((saved[v.id]||{}).n||"").trim()).length});
+let busy=false,note="";
+const bar=()=>{
+  const c=count(),any=changed(),s=saved._sent,same=!any&&!!s;$("text").value=any?message():same?s.text:"";
+  const sum=`${c.r} of ${all.length} rated, ${c.p} ${c.p===1?"pin":"pins"}, ${c.n} ${c.n===1?"note":"notes"}.`;
+  $("state").textContent=note||(same?`Sent to Claude ${s.at}. ${sum}`:`${sum} ${s?"Only what is new since you last sent will go out.":"Nothing is sent until you press Send everything."}${stored?" Saved in this browser.":" This browser can't save it, so send before you close the page."}`);
+  $("send").disabled=busy||!any||!!same;$("send").textContent=busy?"Sending":same?"Sent":"Send everything";$("copy").disabled=!any&&!same;
+};
+const paint=()=>{
+  document.querySelectorAll("[data-rate]").forEach(b=>b.setAttribute("aria-pressed",String((saved[b.dataset.rate]||{}).r===b.dataset.r)));
+  document.querySelectorAll("[data-badge]").forEach(b=>{const id=b.dataset.badge,k=pinsOf(id).length,n=((saved[id]||{}).n||"").trim();b.textContent=k?k+(k===1?" pin":" pins"):n?"Note":""});
+  bar();
+};
+const save=()=>{note="";try{localStorage.setItem(PAGE.key,JSON.stringify(saved));stored=true}catch(e){stored=false}paint()};
+const fill=()=>{all.forEach(v=>paintPins(v.id));document.querySelectorAll("[data-note]").forEach(t=>t.value=(saved[t.dataset.note]||{}).n||"");paint()};
+
+saved=load();migrate();
+$("h1").textContent=PAGE.h1;$("intro").textContent=PAGE.intro;
+if(card.length){$("cardbox").hidden=false;$("cardtitle").textContent=PAGE.cardTitle||"";$("cardtext").textContent=PAGE.cardText||"";
+  $("card").innerHTML=card.map(v=>`<article class="tile"><button class="chip" data-open="${esc(v.id)}" aria-label="Open ${esc(v.name)} large"><img src="${esc(v.img)}" alt="${esc(v.name)} swatch">${v.evening?`<img class="eve" src="${esc(v.evening)}" alt="${esc(v.name)} in evening light">`:""}<b data-badge="${esc(v.id)}"></b></button><h3>${esc(v.name)}</h3><p class="mut">${esc(v.text)}</p>${rateHtml(v)}</article>`).join("")}
+if(views.length){$("viewbox").hidden=false;$("viewtitle").textContent=PAGE.viewTitle||"";
+  $("track").innerHTML=views.map((v,i)=>`<section class="slide" id="s${i}">${bigHtml(v,i+1)}</section>`).join("")}
+fill();
+
+const idAt=e=>{const s=e.closest(".slide,dialog");return s&&s.querySelector("[data-shot]").dataset.shot};
+document.addEventListener("click",e=>{
+  const t=e.target.closest("button,.shot");if(!t)return;const d=t.dataset;
+  if(d.rate){const s=rec(d.rate);s.r=s.r===d.r?"":d.r;save()}
+  else if(d.open){const v=item(d.open);$("big").innerHTML=bigHtml(v,0,true);fill();$("big").showModal()}
+  else if("close" in d)$("big").close();
+  else if(d.pin!==undefined){const id=idAt(t);t.closest(".slide,dialog").querySelector(`[data-pinnote="${d.pin}"]`).focus()}
+  else if(d.del!==undefined){const id=idAt(t);rec(id).pins.splice(+d.del,1);paintPins(id);save()}
+  else if(d.shot){const id=d.shot,b=t.getBoundingClientRect(),s=rec(id),r=v=>Math.round(Math.max(0,Math.min(100,v))*10)/10;if(b.height<40)return;(s.pins||(s.pins=[])).push({x:r((e.clientX-b.left)/b.width*100),y:r((e.clientY-b.top)/b.height*100),t:""});paintPins(id);save();t.parentElement.querySelector(`[data-pinnote="${s.pins.length-1}"]`).focus({preventScroll:innerWidth>700})}
+});
+$("big").addEventListener("click",e=>{if(e.target===$("big"))$("big").close()});
+document.addEventListener("input",e=>{const t=e.target,d=t.dataset;if(d.note)rec(d.note).n=t.value;else if(d.pinnote!==undefined)rec(idAt(t)).pins[+d.pinnote].t=t.value;else return;save()});
+
+let cur=0;const pos=()=>{$("pos").textContent=`${cur+1} / ${views.length}`};pos();
+const go=i=>{cur=Math.max(0,Math.min(views.length-1,i));$("s"+cur).scrollIntoView({behavior:matchMedia("(prefers-reduced-motion:reduce)").matches?"auto":"smooth",block:"nearest",inline:"center"})};
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){cur=+e.target.id.slice(1);pos()}}),{root:$("track"),threshold:.6});
+document.querySelectorAll(".slide").forEach(s=>io.observe(s));
+$("prev").onclick=()=>go(cur-1);$("next").onclick=()=>go(cur+1);
+document.addEventListener("keydown",e=>{
+  const m={ArrowLeft:[-1,0],ArrowRight:[1,0],ArrowUp:[0,-1],ArrowDown:[0,1]}[e.key];if(!m||e.target.tagName==="TEXTAREA")return;
+  if(e.target.dataset.pin!==undefined){e.preventDefault();const id=idAt(e.target),k=e.target.dataset.pin,q=rec(id).pins[+k],box=e.target.closest(".shot");q.x=Math.max(0,Math.min(100,q.x+m[0]));q.y=Math.max(0,Math.min(100,q.y+m[1]));paintPins(id);save();box.querySelector(`[data-pin="${k}"]`).focus();return}
+  if(m[0]&&views.length&&!$("big").open)go(cur+m[0]);
+});
+
+$("copy").onclick=async()=>{try{await navigator.clipboard.writeText($("text").value);note="Copied. Paste it in the thread."}catch(e){note="Copy was blocked. Open the message above the bar and copy it by hand.";document.querySelector("details").open=true;$("text").select()}bar()};
+/* one message, at most 4 KB per comment; longer ones become one thread and only the last part wakes Claude */
+const parts=m=>{const size=s=>new TextEncoder().encode(s).length,out=[""];for(const line of m.split("\n"))for(const bit of (size(line)>1200?line.match(/[^]{1,300}/gu):[line])){const j=out[out.length-1],n=j?j+"\n"+bit:bit;if(size(n)>3800)out.push(bit);else out[out.length-1]=n}return out};
+let comments=null;(async()=>{try{comments=await window.claude?.use?.("comments")||null}catch(e){comments=null}})();
+$("send").onclick=async()=>{
+  const m=message(),went=all.map(v=>[v.id,sig(v.id)]);let begun=false;busy=true;note="";bar();
+  try{
+    const can=comments?await comments.canSendToClaude():"off";
+    if(can!=="available")throw {code:"claude_unavailable"};
+    const p=parts(m),anchor=await comments.anchorFor($("h1"));
+    if(p.length===1)await comments.sendToClaude({anchor,text:p[0]});
+    else{const t=await comments.create({anchor,text:p[0]});begun=true;for(const x of p.slice(1,-1))await comments.reply(t.threadId,x);await comments.sendToClaude({threadId:t.threadId,text:p[p.length-1]})}
+    for(const [id,g] of went)if(g.r||g.n||g.p.length||(saved[id]||{}).sent)rec(id).sent=g;
+    saved._sent={items:true,text:m,at:new Date().toLocaleString([],{month:"short",day:"numeric",hour:"numeric",minute:"2-digit"})};busy=false;save();
+  }catch(e){
+    busy=false;const c=e&&e.code;
+    note=begun?"Only part of it was sent. Press Copy and paste the whole message in the thread.":c==="consent_required"?"Not sent: the page needs your OK to comment for you. Your notes are still here.":c==="claude_unavailable"?"Not sent: Claude can't receive it from this page right now. Press Copy and paste it in the thread.":"I can't tell if it was sent. Press Copy and paste it in the thread to be sure.";bar();
+  }
+};
+const hot=window.claude?.hot;hot?.snapshot?.(()=>saved);hot?.ready?.(d=>{if(!Object.keys(saved).length&&d&&Object.keys(d).length){saved=d;migrate();fill()}});
+addEventListener("claude:export",e=>e.detail.setRows(views.length?"#track":"#card",all.map(v=>({Name:v.name,About:v.text,Rating:(saved[v.id]||{}).r||"",Note:(saved[v.id]||{}).n||"",Pins:pinsOf(v.id).map((q,i)=>`${i+1} (${Math.round(q.x)}%, ${Math.round(q.y)}%): ${q.t}`).join("; ")}))));
+}
+</script>
+</body>
+</html>
