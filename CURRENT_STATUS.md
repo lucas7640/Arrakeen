@@ -1,6 +1,6 @@
 # Current status
 
-Updated 2026-12-22 (US Eastern) from Lucas's ratings and the local project folder. The previous snapshot (2026-12-20, layout 1.15) is out of date. Its stills are kept only for the progress video in [Reviews/Old_1.15_for_progress_video](Reviews/Old_1.15_for_progress_video).
+Updated 2026-12-28 (US Eastern) from Lucas's ratings and the local project folder. The previous snapshot (2026-12-20, layout 1.15) is out of date. Its stills are kept only for the progress video in [Reviews/Old_1.15_for_progress_video](Reviews/Old_1.15_for_progress_video).
 
 Blender files stay on Lucas's PC under `C:\Users\Lucas\ChatGPT\Arrakis\FlightPreview\Mesas\` because of their size. This repository holds the builders, checks, notes and approved stills.
 
@@ -19,23 +19,47 @@ Blender files stay on Lucas's PC under `C:\Users\Lucas\ChatGPT\Arrakis\FlightPre
 
 The full FINAL render needs Lucas's go-ahead.
 
-## Approved models, not yet merged into one city file
+Newer local city copies exist after 1.6.13 (1.6.12c with Paul's new hands, 1.6.16b with the reworked forearm clasp). They are not rated yet. Lucas set the ornithopter flight aside on 2026-12-24.
 
-- **Cast (14 people):** approved and final, ready for the city.
-- **Ornithopter interior 3.1:** complete for now.
-- **Landing gear 2.5:** approved for the city.
-- **Palace materials:** all 25 approved. See [Materials/PALACE_MATERIALS.md](Materials/PALACE_MATERIALS.md).
-- **Green palace walls:** design B, wind blades.
-- **New roof towers and higher pyramid windows:** rated Really good.
+## Approved, not yet in the city file
 
-Plan: put the palace materials, wall panels, ornithopter interior and cast fixes into the city in one pass.
+**None of the work below is in the main city file.** Each part is saved in its own file on Lucas's PC. The city pass needs Lucas's go-ahead.
 
-## In progress
+Approved by 2026-12-22:
 
-- Palace falcon emblem: being reworked. It is not in this repository.
-- Paul's right thumb (`Hands1612c`).
-- Paul and Hayt's handshake, changing to a forearm grip (`Clasp1614`).
+- **Cast (14 people):** approved and final.
+- **Ornithopter interior 3.1** and **landing gear 2.5**.
+- **Palace materials:** all 25. See [Materials/PALACE_MATERIALS.md](Materials/PALACE_MATERIALS.md).
 
+Approved from 2026-12-23 to 2026-12-28, with stills in [Reviews/Approved_2026-12-28](Reviews/Approved_2026-12-28):
+
+| Part | Newest version | Folder in `FlightPreview/Mesas` | Lucas |
+|---|---|---|---|
+| Palace wind blade walls | v02 | `PalacePanels` | picked design B |
+| Palace falcon, high windows, roof towers | v10 | `PalacePanels` | Really good |
+| Spice factory | v01, clay only | `SpiceFactory01` | Really good |
+| Spice harvester | v07, gold windows | `HarvesterCarrier02` | "this looks great" |
+| Grav lifter carrier | v08, gold windows | `HarvesterCarrier02` | "this looks great" |
+| Passenger cabin | v02, colors and materials | `Fleet116/CabinDetail01` | "these all look great" |
+| Ground behind the palace | v02 | `Overnight1228/Ground_v02` | Really good |
+| North Fort roofs and yard | v02 | `Overnight1228/Fort_v02` | Really good |
+| Workers' houses by the spice factory | v02 | `Overnight1228/Houses_v02` | Really good |
+| Roofs of the flat city blocks | v02 | `Overnight1228/Blocks_v02` | Really good |
+| Canyon rocks at the start | v01 | `Overnight1228/Rocks_v01` | Really good |
+| Temple roof beside the palace | v02 | `Overnight1228/Roof_v02` | "these all look great" |
+
+## Waiting for Lucas's rating
+
+- **Spaceport v02 with materials** (`Spaceport01`). The v01 clay shapes were called amazing.
+- **World ground and lighter mountains v02** (`WorldGround01`, local only).
+- **Forearm clasp between Paul and Hayt**, city 1.6.16b (`Clasp1616`, local only). The first grip in 1.6.14 was rejected: do not use it.
+
+## Open
+
+- Flicker in motion is not checked for any of the new parts.
+- Rocks: one smooth patch where the main road meets them, and the soft hillside to the southwest.
+- The small houses near the palace are not started.
+- Spice factory: separator towers, receiving hall, unloading sheds, paving and materials.
 ## Where things live
 
 | Local folder | What |

@@ -68,9 +68,23 @@ SPEC = {
     C + "lamp":   dict(rgb=(90, 60, 30), rough=.3, low=(-99, -98), dust=0, top=0, vary=0, emit=AMBER),
 }
 if "v02" not in C: SPEC[C + "glass"] = dict(rgb=(30, 27, 26), rough=.12, low=(-99, -98), dust=0, top=0, vary=0, emit=((1.0, .55, .26), .16))      # big cabin panes: dark glass with a calm, even glow
+SPEC[C + "glow"] = dict(rgb=(120, 84, 50), rough=.4, low=(-99, -98), dust=0, top=0, vary=0, emit=((1.0, .66, .38), 22.0)); SPEC[C + "screen"] = dict(rgb=(60, 48, 36), rough=.3, low=(-99, -98), dust=0, top=0, vary=0, emit=((1.0, .56, .22), .9))
 used = {s.material.name for o in bpy.data.objects if o.type == 'MESH' for s in o.material_slots if s.material}
 miss = [n for n in used if n not in SPEC]
 if miss: raise SystemExit(f"No colour for {miss}")
 for n in sorted(used): mat(bpy.data.materials[n], **SPEC[n])
+if C + "glow" in used:                                            # carrier v06 on: see-through cockpit glass, clear with a light tint and real reflections
+    m = bpy.data.materials[C + "glass"]; nt = m.node_tree; nt.nodes.clear(); N = nt.nodes.new
+    o_, mx, tr, gs, fz, ad = N("ShaderNodeOutputMaterial"), N("ShaderNodeMixShader"), N("ShaderNodeBsdfTransparent"), N("ShaderNodeBsdfGlossy"), N("ShaderNodeLayerWeight"), N("ShaderNodeMapRange")
+    gold = "v06" not in C                                         # carrier v07 on: tinted reflective gold
+    tr.inputs[0].default_value = (.17, .10, .04, 1) if gold else (.84, .82, .77, 1); gs.inputs["Color"].default_value = (1.0, .66, .27, 1) if gold else (1, 1, 1, 1); gs.inputs["Roughness"].default_value = .05 if gold else .06; fz.inputs["Blend"].default_value = .35; ad.inputs[3].default_value = .5 if gold else .05; ad.inputs[4].default_value = .95 if gold else .75
+    L_ = nt.links.new; L_(fz.outputs["Fresnel"], ad.inputs[0]); L_(ad.outputs[0], mx.inputs[0]); L_(tr.outputs[0], mx.inputs[1]); L_(gs.outputs[0], mx.inputs[2]); L_(mx.outputs[0], o_.inputs[0])
+    if gold:                                                      # glare: a mirror-sharp reflection plus a wide soft one, and panes that are not perfectly flat
+        g2, mg, nz, bp = N("ShaderNodeBsdfGlossy"), N("ShaderNodeMixShader"), N("ShaderNodeTexNoise"), N("ShaderNodeBump")
+        g2.inputs["Color"].default_value = (1.0, .60, .24, 1); g2.inputs["Roughness"].default_value = .28; mg.inputs[0].default_value = .3; nz.inputs["Scale"].default_value = .5; nz.inputs["Detail"].default_value = 0; bp.inputs["Strength"].default_value = .12; bp.inputs["Distance"].default_value = .3
+        L_(nz.outputs[0], bp.inputs["Height"]); L_(bp.outputs[0], gs.inputs["Normal"]); L_(gs.outputs[0], mg.inputs[1]); L_(g2.outputs[0], mg.inputs[2]); L_(mg.outputs[0], mx.inputs[2])
+if C + "glow" in used and "v06" not in C:                         # harvester windows: the same gold, solid because there is no room behind them
+    m = bpy.data.materials[H + "glass"]; nt = m.node_tree; nt.nodes.clear(); o_, bs = nt.nodes.new("ShaderNodeOutputMaterial"), nt.nodes.new("ShaderNodeBsdfPrincipled"); nt.links.new(bs.outputs[0], o_.inputs[0])
+    bs.inputs["Base Color"].default_value = (.62, .37, .13, 1); bs.inputs["Metallic"].default_value = 1; bs.inputs["Roughness"].default_value = .07; bs.inputs["Emission Color"].default_value = (1, .5, .2, 1); bs.inputs["Emission Strength"].default_value = .04
 print("MATERIALS", len(used), "| not used:", [n for n in SPEC if n not in used])
 bpy.ops.wm.save_as_mainfile(filepath=OUT, compress=True); print("SAVED", OUT)

@@ -1,6 +1,8 @@
 # Arrakeen city and vehicle studies, 28 December 2026
 
-These are separate **source candidates pending visual approval**. They cover six city studies, a clay passenger cabin, a port revision and a carrier detail pass. No changes have been applied to the production city. The small-house study near the palace had not started. There is no motion-flicker review for these studies.
+**Update, later on 2026-12-28:** Lucas approved the palace ground, North Fort, temple roof, workers' houses, block roofs, canyon walls and the cabin. The cabin now has materials (`cabin_v02.py`), and carrier v05 was replaced by carrier v08 with harvester v07 (`build_v11.py`). Only the spaceport v02 still waits for a rating. The checks and limits below are unchanged, and nothing is in the production city yet.
+
+The text below describes the state when these files were first published, as **source candidates pending visual approval**. They cover six city studies, a clay passenger cabin, a port revision and a carrier detail pass. No changes have been applied to the production city. The small-house study near the palace had not started. There is no motion-flicker review for these studies.
 
 The starting point is PR #11 at `44dcf691df64e481965f633b29cbf6e54764d4d2`. The port uses its site builder and shape kit. The carrier uses its harvester v05, sifter, material and geometry helpers. Those files are unchanged here.
 
