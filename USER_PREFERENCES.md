@@ -33,4 +33,7 @@
 - Fremen blue eyes are a light blue. Stillsuit catch tubes sit under the septum, never on top of the nose. Stilgar is 50 to 55 with a long beard with grey in it.
 - No wind effects on the market or any ground-level things.
 - The palace guard's blade is made from a worm tooth.
+- Ships use grav lifters, never turbines, fans or jets, and no thin necks. The approved ornithopter is the exception.
+- Build the simplest version of what he describes first. Add detail once the shape is approved.
+- The Atreides symbol is a flat, simple falcon from his own sketch. Use reference pictures for the general idea only and never copy them.
 - Preferred concept directions: Split Octagon port, Branching Fan, Alia's Notched Needle, Courtyard Mesa, Terraced Fingers and Split-Court Arcade apartments, Shaded Procession, Terrace Market, Diagonal Gate palace.

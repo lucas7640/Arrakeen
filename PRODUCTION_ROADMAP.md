@@ -8,7 +8,7 @@ Update 2026-12-22: rendering is allowed when it is needed, but keep it cheap (fe
 
 ## City checkpoint chain (December 2026)
 
-1.6.10i Vesper, 1.6.11a Caravan, 1.6.11b Tides, 1.6.11c Bazaar, 1.6.11d Works, 1.6.11e Port, 1.6.11f Continuity, 1.6.11g Models, 1.6.12 Finish and 1.6.13 Focus are built. Next: merge the approved models (cast, ornithopter interior, palace materials, wall panels) into one city copy, then 1.7 full production and rendering. Each checkpoint needs Lucas's go-ahead. See [CURRENT_STATUS.md](CURRENT_STATUS.md).
+1.6.10i Vesper, 1.6.11a Caravan, 1.6.11b Tides, 1.6.11c Bazaar, 1.6.11d Works, 1.6.11e Port, 1.6.11f Continuity, 1.6.11g Models, 1.6.12 Finish and 1.6.13 Focus are built. Next: merge the approved models (cast, ornithopter interior, palace materials, walls and falcon, spice factory, harvester and carrier, passenger cabin, and the city detail parts of December 28) into one city copy and check it for flicker, then 1.7 full production and rendering. Each checkpoint needs Lucas's go-ahead. See [CURRENT_STATUS.md](CURRENT_STATUS.md).
 
 ## Phase 1: Lock the architecture and world layout (40% to 50%)
 

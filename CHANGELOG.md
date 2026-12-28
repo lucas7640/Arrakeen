@@ -2,6 +2,14 @@
 
 This repository tracks project decisions and checkpoints. Scene files, rendered clips and reference art are not yet stored here.
 
+## 1.6.16b · 2026-12-28 · Approved palace, factory, vehicle, cabin and city detail work
+
+Brings the December 28 city studies from PR 12 to main. That pull request was merged into the branch of PR 11, not into main.
+
+Added the builders for the palace wind blade walls, high windows, roof towers and the falcon drawn from Lucas's own sketch, carrier v06 to v08 with harvester v06 and v07 (cockpit and gold windows), and the passenger cabin with colors and materials. Added 16 approved stills, notes for each folder, and new status, roadmap and preferences.
+
+None of this is in the main city file yet. Not included: .blend files (size), the world ground and the forearm clasp (not rated yet), and rejected versions.
+
 ## 2026-12-22 · City 1.6.11c to 1.6.13, approved models and render optimizer
 
 Added the builders, checks and notes for 1.6.11c Bazaar, 1.6.11d Works, 1.6.11e Port, 1.6.11f Continuity, 1.6.11g Models, 1.6.12 Finish and 1.6.13 Focus (render optimizer, about 44 hours for the FINAL flight instead of about 235), plus the cast, palace stone, landing deck and fleet builders. Added PALACE_MATERIALS.md with the 25 approved materials and their swatches, the two handoff files, the review page template, approved stills, and the old 1.15 stills for the progress video. Updated status, roadmap and preferences.
