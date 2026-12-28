@@ -1,0 +1,41 @@
+{
+  "movie": "Arrakeen_1_92_Factory_and_Clasp_10s.mp4",
+  "parts": [
+    {
+      "dir": "01_Factory",
+      "first": 677,
+      "last": 796,
+      "title": "The refinery",
+      "forecast": 25.256
+    },
+    {
+      "dir": "02_Clasp",
+      "first": 6510,
+      "last": 6629,
+      "title": "The forearm clasp",
+      "forecast": 21.515
+    }
+  ],
+  "fps": 24,
+  "dimensions": [
+    1920,
+    1080
+  ],
+  "shots": [
+    {
+      "cap": 32,
+      "th": 0.035,
+      "min": 8,
+      "blur": true
+    },
+    {
+      "cap": 64,
+      "th": 0.023,
+      "min": 12,
+      "blur": false
+    }
+  ],
+  "fresh": true,
+  "source": "Arrakis_1_92_Trailer_10s.blend",
+  "cooldown": "Account for 90 s setup on first frame after blur changes."
+}
