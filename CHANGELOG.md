@@ -2,6 +2,20 @@
 
 This repository tracks project decisions and checkpoints. Scene files, rendered clips and reference art are not yet stored here.
 
+## 1.6.17i · 2026-12-30 · Hayt's new uniform and face, new walk, calm handshake camera, clear sky, harder bank
+
+- **Hayt's uniform v16** (`Uniform1230`): white coat with an overlapping flap over a tan stillsuit, square mesh panels, stitched collar edge, gold dress buttons, every green part in dark pine. Lucas rated it Really good and picked the green.
+- **Hayt's second face v03** (`HaytFace01`): approved by Lucas. The first face is kept.
+- **Walk and forearm clasp** (`Walk1617`, city 1.6.17f): a walk built from footprints instead of a sliding jog, the robe as cloth, and both arms reaching out of the last step.
+- **Clear sky** (1.6.17g): no clouds in any shot, as Lucas asked.
+- **Calm handshake camera** (1.6.17i): no zoom into the clasp, as Lucas asked. Do not use 1.6.17h.
+- **Shoulders 55 cm** and two uniforms that can be swapped, not in a city file yet.
+- **Harder bank and matching controls** (`Bank1617` and `Controls1617`, city 1.6.17d and e): the ship leans about 45 degrees in the refinery turn, and the yoke, hands and horizon dial follow. The bank itself was made on December 29.
+
+The uniform and the new face are not in the city file yet. The walk, camera, sky, shoulders, controls and the new face on the uniform still wait for Lucas's rating.
+
+Not included: .blend files and stored motion data (size), video clips, reference photos and videos, ChatGPT's walk and handshake (still being worked on), and the builders of city 1.6.17a to c from December 28 (new harvester and carrier, ground, spice factory).
+
 ## 1.6.16b · 2026-12-28 · Approved palace, factory, vehicle, cabin and city detail work
 
 Brings the December 28 city studies from PR 12 to main. That pull request was merged into the branch of PR 11, not into main.

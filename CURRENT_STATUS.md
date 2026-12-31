@@ -1,6 +1,6 @@
 # Current status
 
-Updated 2026-12-28 (US Eastern) from Lucas's ratings and the local project folder. The previous snapshot (2026-12-20, layout 1.15) is out of date. Its stills are kept only for the progress video in [Reviews/Old_1.15_for_progress_video](Reviews/Old_1.15_for_progress_video).
+Updated 2026-12-30 (US Eastern) from Lucas's ratings and the local project folder. The previous snapshot (2026-12-20, layout 1.15) is out of date. Its stills are kept only for the progress video in [Reviews/Old_1.15_for_progress_video](Reviews/Old_1.15_for_progress_video).
 
 Blender files stay on Lucas's PC under `C:\Users\Lucas\ChatGPT\Arrakis\FlightPreview\Mesas\` because of their size. This repository holds the builders, checks, notes and approved stills.
 
@@ -19,11 +19,24 @@ Blender files stay on Lucas's PC under `C:\Users\Lucas\ChatGPT\Arrakis\FlightPre
 
 The full FINAL render needs Lucas's go-ahead.
 
-Newer local city copies exist after 1.6.13 (1.6.12c with Paul's new hands, 1.6.16b with the reworked forearm clasp). They are not rated yet. Lucas set the ornithopter flight aside on 2026-12-24.
+Newer local city copies, each made from the one before:
+
+| Checkpoint | Folder | What it adds | State |
+|---|---|---|---|
+| 1.6.17a | `Harvester1617` (local only) | new spice harvester and carrier | Really good |
+| 1.6.17b | `Ground1617` (local only) | new ground and lighter mountains | Really good |
+| 1.6.17c | `Factory1617` (local only) | spice factory v03 with materials | materials rated Very good, city view not rated |
+| 1.6.17d Bank | `Bank1617` | about 45 degrees of bank in the refinery turn | not rated |
+| 1.6.17e Controls | `Controls1617` | yoke, hands and horizon dial follow the bank | not rated |
+| 1.6.17f Walk | `Walk1617` | Hayt's new walk, robe as cloth, forearm clasp | not rated |
+| 1.6.17g Clear sky | `Walk1617` | no clouds (Lucas's rule for every shot) | not rated |
+| 1.6.17i Calm camera | `Walk1617` | no zoom into the handshake, Paul's sleeve rebuilt | **newest**, not rated |
+
+Do not use 1.6.17h: its sleeve has a rough strip. 1.6.12c has Paul's new hands.
 
 ## Approved, not yet in the city file
 
-**None of the work below is in the main city file.** Each part is saved in its own file on Lucas's PC. The city pass needs Lucas's go-ahead.
+**The work below is not in the city file, except the spice harvester, the carrier and the spice factory** (1.6.17a and 1.6.17c, see above). Each part is saved in its own file on Lucas's PC. The city pass for the rest needs Lucas's go-ahead.
 
 Approved by 2026-12-22:
 
@@ -48,18 +61,32 @@ Approved from 2026-12-23 to 2026-12-28, with stills in [Reviews/Approved_2026-12
 | Canyon rocks at the start | v01 | `Overnight1228/Rocks_v01` | Really good |
 | Temple roof beside the palace | v02 | `Overnight1228/Roof_v02` | "these all look great" |
 
+Approved on 2026-12-30, with stills in [Reviews/Approved_2026-12-30](Reviews/Approved_2026-12-30):
+
+| Part | Newest version | Folder in `FlightPreview/Mesas` | Lucas |
+|---|---|---|---|
+| Hayt's new uniform | v16, dark pine | `Uniform1230` | Really good, then picked the green |
+| Hayt's second face | v03 | `HaytFace01` | "looks great" |
+
 ## Waiting for Lucas's rating
 
+Stills of the December 30 work are in [Reviews/Waiting_2026-12-30](Reviews/Waiting_2026-12-30).
+
+- **Hayt's new face on the new uniform**, with the hair made again for the film (`HaytFace01`).
+- **Walk, clear sky and calm handshake camera** (`Walk1617`, city 1.6.17f to 1.6.17i). Lucas is having a new walk made in ChatGPT from Lucas's own video. It is planned to replace this walk.
+- **Shoulders at 55 cm** in both uniforms (`Walk1617`).
+- **Harder bank with matching controls** (`Bank1617`, `Controls1617`). Known: Paul's left hand and sleeve pass into the left knee guard in this turn, outside the picture in the three frames checked.
 - **Spaceport v02 with materials** (`Spaceport01`). The v01 clay shapes were called amazing.
-- **World ground and lighter mountains v02** (`WorldGround01`, local only).
-- **Forearm clasp between Paul and Hayt**, city 1.6.16b (`Clasp1616`, local only). The first grip in 1.6.14 was rejected: do not use it.
+- **Forearm grip between Paul and Hayt**, first in city 1.6.16b and still used in 1.6.17i (`Clasp1616`, local only). The first grip in 1.6.14 was rejected: do not use it.
 
 ## Open
 
 - Flicker in motion is not checked for any of the new parts.
 - Rocks: one smooth patch where the main road meets them, and the soft hillside to the southwest.
 - The small houses near the palace are not started.
-- Spice factory: separator towers, receiving hall, unloading sheds, paving and materials.
+- Light versions of the new face's hair for far shots.
+- Uniform and new face have to be put into the city together with the final walk.
+
 ## Where things live
 
 | Local folder | What |

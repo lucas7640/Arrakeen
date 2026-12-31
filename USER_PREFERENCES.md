@@ -32,6 +32,8 @@
 - Characters must not look like clay dolls; the target is a high-end game trailer look. Paul flies with bare wrapped hands, not gloves. Paul's face looks about 35, imperial, short haircut.
 - Fremen blue eyes are a light blue. Stillsuit catch tubes sit under the septum, never on top of the nose. Stilgar is 50 to 55 with a long beard with grey in it.
 - No wind effects on the market or any ground-level things.
+- No clouds in the sky in any shot. The camera does not zoom into the handshake.
+- Hayt's clothing is cut straight and boxy, not curvy. Edges and seams are woven cloth and thread, never smooth rubbery cords. All greens on the uniform are one dark pine.
 - The palace guard's blade is made from a worm tooth.
 - Ships use grav lifters, never turbines, fans or jets, and no thin necks. The approved ornithopter is the exception.
 - Build the simplest version of what he describes first. Add detail once the shape is approved.
