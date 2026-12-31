@@ -26,8 +26,8 @@ Newer local city copies, each made from the one before:
 | 1.6.17a | `Harvester1617` (local only) | new spice harvester and carrier | Really good |
 | 1.6.17b | `Ground1617` (local only) | new ground and lighter mountains | Really good |
 | 1.6.17c | `Factory1617` (local only) | spice factory v03 with materials | materials rated Very good, city view not rated |
-| 1.6.17d Bank | `Bank1617` | about 45 degrees of bank in the refinery turn | not rated |
-| 1.6.17e Controls | `Controls1617` | yoke, hands and horizon dial follow the bank | not rated |
+| 1.6.17d Bank | `Bank1617` | about 45 degrees of bank in the refinery turn | Really good, rated together with 1.6.17e |
+| 1.6.17e Controls | `Controls1617` | yoke, hands and horizon dial follow the bank | Really good |
 | 1.6.17f Walk | `Walk1617` | Hayt's new walk, robe as cloth, forearm clasp | not rated |
 | 1.6.17g Clear sky | `Walk1617` | no clouds (Lucas's rule for every shot) | not rated |
 | 1.6.17i Calm camera | `Walk1617` | no zoom into the handshake, Paul's sleeve rebuilt | **newest**, not rated |
@@ -68,19 +68,21 @@ Approved on 2026-12-30, with stills in [Reviews/Approved_2026-12-30](Reviews/App
 | Hayt's new uniform | v16, dark pine | `Uniform1230` | Really good, then picked the green |
 | Hayt's second face | v03 | `HaytFace01` | "looks great" |
 
+The harder bank with matching controls (`Bank1617`, `Controls1617`) was also approved on 2026-12-30, Really good. It is already in the city file from 1.6.17e on.
+
 ## Waiting for Lucas's rating
 
-Stills of the December 30 work are in [Reviews/Waiting_2026-12-30](Reviews/Waiting_2026-12-30).
+Stills of the unrated December 30 work are in [Reviews/Waiting_2026-12-30](Reviews/Waiting_2026-12-30).
 
 - **Hayt's new face on the new uniform**, with the hair made again for the film (`HaytFace01`).
 - **Walk, clear sky and calm handshake camera** (`Walk1617`, city 1.6.17f to 1.6.17i). Lucas is having a new walk made in ChatGPT from Lucas's own video. It is planned to replace this walk.
 - **Shoulders at 55 cm** in both uniforms (`Walk1617`).
-- **Harder bank with matching controls** (`Bank1617`, `Controls1617`). Known: Paul's left hand and sleeve pass into the left knee guard in this turn, outside the picture in the three frames checked.
 - **Spaceport v02 with materials** (`Spaceport01`). The v01 clay shapes were called amazing.
 - **Forearm grip between Paul and Hayt**, first in city 1.6.16b and still used in 1.6.17i (`Clasp1616`, local only). The first grip in 1.6.14 was rejected: do not use it.
 
 ## Open
 
+- **Known flaw in the approved bank** (`Controls1617`): Paul's left hand and sleeve pass into the left knee guard in this turn, outside the picture in the three frames checked.
 - Flicker in motion is not checked for any of the new parts.
 - Rocks: one smooth patch where the main road meets them, and the soft hillside to the southwest.
 - The small houses near the palace are not started.
